@@ -1,9 +1,9 @@
 ### Configuration Tool Wiki
 * Overview
-  * Layout
-* Details
+* Layout
   * Icon Menu
   * Device List Table
   * Search Method
   * General Options
   * Channel Options
+* Details
