@@ -1,4 +1,4 @@
-### Configuration Tool
+### Configuration Tool Wiki
 * Overview
   * Layout
 * Details
