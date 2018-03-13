@@ -6,4 +6,10 @@
   * Search Method
   * General Options
   * Channel Options
-* Details
+* Configuration
+  * Search
+  * Setting
+  * Upload
+  * Reset
+  * Factory
+
