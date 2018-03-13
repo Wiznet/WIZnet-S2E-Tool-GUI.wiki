@@ -2,7 +2,7 @@
 * Overview
   * Layout
 * Details
-  * Buttons
+  * Icon Menu
   * Device List Table
   * Search Method
   * General Options
