@@ -2,7 +2,7 @@ Welcome to the WIZnet-S2E-Tool-GUI wiki!
 
 ## Contents
 
-### Configuration Tool
+### Configuration Tool Wiki
 * Overview
   * Layout
 * Details
