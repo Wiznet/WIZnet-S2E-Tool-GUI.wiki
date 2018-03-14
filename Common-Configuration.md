@@ -30,7 +30,7 @@ If you get fails, it may be due to the following causes.
     This occurs when an out-of-range value or an invalid value is entered. \
     You can check the parameter that caused the error from pop-up.
 
-    <img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/config_invalid.png" width="45%"></img>
+    <img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/config_invalid.png" width="50%"></img>
 
 
 ## Upload
