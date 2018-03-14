@@ -6,6 +6,6 @@
   * [Setting](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Common-Configuration#setting)
   * [Upload](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Common-Configuration#upload)
   * [Reset](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Common-Configuration#reset)
-  * [Factory](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Common-Configuration#factory)
+  * [Factory](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Common-Configuration#factory-reset)
 * TroubleShooting Guide
 
