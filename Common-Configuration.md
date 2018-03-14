@@ -1,0 +1,64 @@
+# Common Configuration
+
+## Search
+
+Open the configuration tool and click the search button. 
+
+If the board is turned on and connected to the same network, 
+the MAC address and device name of the searched device can be checked from configuration tool.
+
+When you click on a device, each of information appears in the right pane.
+
+<img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/config_search.png" width="80%"></img>
+
+## Setting
+
+Setting button is used to apply your configurations.
+After changing the setting, press the button to advance the configuration.
+
+* configuration setting success
+
+If the setting is performed successfully, you can check the following message displayed.
+
+<img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/config_setok.png" width="80%"></img>
+
+
+* configuration setting fail
+
+If you get fails, it may be due to the following causes.
+
+  * Invalid command
+  
+    This occurs when an out-of-range value or an invalid value is entered.
+    You can check the parameter that caused the error from pop-up.
+
+    <img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/config_invalid.png" width="80%"></img>
+
+
+## Upload
+
+You can upload the firmware binary file from Upload button.
+
+The following pop-up will appear once the firmware upload is complete.
+
+<img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/config_upload_ok.png" width="80%"></img>
+
+Use TCP/UDP port 50002 to upload firmware to device. \
+Firmware upload can be unsuccessful due to firewall or virus protection software.
+
+In this case, try to upload after turning off the firewall or virus protection software.
+
+If the following error occurs, please refer to this guide.
+  [Troubleshooting Guide: Firmware cannot be uploaded](#Firmware-cannot-be-uploaded)
+
+The module will not work properly if the firmware is not correctly uploaded.
+
+
+## Reset
+
+Reboot device.
+
+## Factory Reset
+
+Returns the settings of device to factory default.
+Then the module will automatically reboot.
