@@ -18,7 +18,7 @@ After changing the setting, press the button to advance the configuration.
 
 If the setting is performed successfully, you can check the following message displayed.
 
-<img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/config_setok.png" width="35%"></img>
+<img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/config_setok.png" width="45%"></img>
 
 
 * configuration setting fail
@@ -30,7 +30,7 @@ If you get fails, it may be due to the following causes.
     This occurs when an out-of-range value or an invalid value is entered. \
     You can check the parameter that caused the error from pop-up.
 
-    <img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/config_invalid.png" width="35%"></img>
+    <img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/config_invalid.png" width="45%"></img>
 
 
 ## Upload
@@ -39,7 +39,7 @@ You can upload the firmware binary file from Upload button.
 
 The following pop-up will appear once the firmware upload is complete.
 
-<img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/config_upload_ok.png" width="35%"></img>
+<img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/config_upload_ok.png" width="45%"></img>
 
 Use TCP/UDP port 50002 to upload firmware to device. \
 Firmware upload can be unsuccessful due to firewall or virus protection software.
