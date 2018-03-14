@@ -56,6 +56,7 @@ Uncompress the downloaded source and open the folder, **run 'cmd' in that path**
 <img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/open_cmd.png" width="75%"></img>
 
 now, run the configuration tool as following command.
+
 `python main_gui.py`
 
 The command prompt window is used for loading, and when loading is completed, the GUI configuration tool is executed.
