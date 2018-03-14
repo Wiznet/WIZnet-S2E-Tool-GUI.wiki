@@ -1,10 +1,8 @@
 ----
-
 **Overview contents**
 * [Environment](#environment)
 * [Support Devices](#support-devices)
 * [Layout](#layout)
-
 ----
 
 **WIZnet-S2E-Tool-GUI** is configuration tool for WIZnet S2E devices. \
