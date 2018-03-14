@@ -1,13 +1,13 @@
 ----
 
 **Getting started guide contents**
-* [Setup](#setup)
+* [Configuration tool setup](#configuration-tool-setup)
   * [Using excutable file](#using-excutable-file-exe)
   * [Using Python](#using-python)
 
 ----
 
-## Setup 
+## Configuration tool setup 
 ### Using excutable file (.exe)
 
 You can download Windows excutable file from [release page.](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/releases)
