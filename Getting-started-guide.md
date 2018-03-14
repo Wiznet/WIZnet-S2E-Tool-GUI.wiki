@@ -35,7 +35,7 @@ Next, install the required python packages.
   Run > Enter 'cmd' (windows command prompt)
   >pip install pyqt5
 
-  <img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/pyqt5_install_cmd.png" width="60%"></img>
+  <img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/pyqt5_install_cmd.png" width="75%"></img>
 
 **Step 3. Excute configuration tool**
 
@@ -43,11 +43,11 @@ Download entire source code from [WIZnet-S2E-Tool-GUI github page.](https://gith
 
 Uncompress the downloaded source and open the folder, **run 'cmd' in that path** using search pane in File Explorer.
 
-<img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/open_cmd.png" width="60%"></img>
+<img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/open_cmd.png" width="75%"></img>
 
 now, run the configuration tool as following command.
 >python main_gui.py
 
 The command prompt window is used for loading, and when loading is completed, the GUI configuration tool is executed.
 
-<img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/python_excute_gui.png" width="70%"></img>
+<img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/python_excute_gui.png" width="75%"></img>
