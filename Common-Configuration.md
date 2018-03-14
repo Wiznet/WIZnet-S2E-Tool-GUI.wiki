@@ -1,4 +1,3 @@
-# Common Configuration
 ## Search
 
 Open the configuration tool and click the search button. 
