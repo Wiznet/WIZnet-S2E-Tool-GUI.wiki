@@ -1,0 +1,53 @@
+## Setup 
+### Using excutable file (.exe)
+
+You can download Windows excutable file from [release page.](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/releases)
+
+When the download is complete, run the Configuration Tool. \
+You can see the main screen as shown in the following figure.
+
+<img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/wizconfigv0.2.png" width="85%"></img>
+
+
+If not, please refer to the following.
+
+  [Troubleshooting Guide: Configuration tool cannot be excute](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Troubleshooting)
+
+----
+### Using Python
+
+If you do not want to use an exe file or have trouble for using exe file, \ 
+you can run the configuration tool directly using Python.
+
+**Step 1. Install Python 3**
+Configuration Tool works on python version 3.x.
+If you don't have Python, refer to [Python download page](https://www.python.org/downloads/)
+
+When installing Python, be sure to **check 'Add Python 3.X to PATH'** on the first screen.
+
+<img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/install_python.png" width="60%"></img>
+
+
+**Step 2. Install python package**
+
+Next, install the required python packages.
+
+  Run > Enter 'cmd' (windows command prompt)
+  >pip install pyqt5
+
+  <img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/pyqt5_install_cmd.png" width="60%"></img>
+
+**Step 3. Excute configuration tool**
+
+Download entire source code from [WIZnet-S2E-Tool-GUI github page.](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI)
+
+Uncompress the downloaded source and open the folder, **run 'cmd' in that path** using search pane in File Explorer.
+
+<img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/open_cmd.png" width="60%"></img>
+
+now, run the configuration tool as following command.
+>python main_gui.py
+
+The command prompt window is used for loading, and when loading is completed, the GUI configuration tool is executed.
+
+<img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/python_excute_gui.png" width="70%"></img>
