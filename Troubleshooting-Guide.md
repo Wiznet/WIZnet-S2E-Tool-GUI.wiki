@@ -1,6 +1,6 @@
-## Conmmon Cases
+## Common Cases
 
-### Configuration tool cannot excute
+### Cannot excute configuration tool
 
 If virus protection(antivirus) software is installed or your PC, \
 The configuration tool may not be able to run normally.
