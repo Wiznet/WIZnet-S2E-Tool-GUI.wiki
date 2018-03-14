@@ -1,10 +1,11 @@
 ### Configuration Tool Wiki
 * Overview
 * Getting started guide
-* Configuration
+* Common Configuration
   * Search
   * Setting
   * Upload
   * Reset
   * Factory
+* TroubleShooting Guide
 
