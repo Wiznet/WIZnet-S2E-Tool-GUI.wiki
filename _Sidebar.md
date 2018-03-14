@@ -6,6 +6,6 @@
   * [Setting](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Common-Configuration#setting)
   * [Firmware upload](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Common-Configuration#upload)
   * [Reset](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Common-Configuration#reset)
-  * [Factory](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Common-Configuration#factory-reset)
+  * [Factory reset](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Common-Configuration#factory-reset)
 * [TroubleShooting Guide](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Troubleshooting-Guide)
 
