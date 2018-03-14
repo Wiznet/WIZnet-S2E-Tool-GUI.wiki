@@ -9,6 +9,7 @@ When you click on a device, each of information appears in the right pane.
 
 <img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/config_search.png" width="90%"></img>
 
+----
 ## Setting
 
 'Setting' button is used to apply your configurations. \
@@ -32,7 +33,7 @@ After changing the setting, press the button to advance the configuration.
 
     <img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/config_invalid.png" width="50%"></img>
 
-
+----
 ## Firmware Upload
 
 You can upload the firmware binary file from 'Upload' button.
@@ -45,13 +46,13 @@ About WIZ750SR, refer to below links.
     - [Official release version](https://github.com/Wiznet/WIZ750SR/releases)
     - [Development version](https://github.com/Wiznet/WIZ750SR/tree/master/Projects/S2E_App/bin)
 
-The following pop-up will appear once the firmware upload is complete.
+  The following pop-up will appear once the firmware upload is complete.
 
   <img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/config_upload_ok.png" width="45%"></img>
 
 
-When do device's firmware upload, use TCP port 50002 to upload firmware to device. \
-Firmware upload can be unsuccessful due to firewall or virus protection software.
+  When do device's firmware upload, use TCP port 50002 to upload firmware to device. \
+  Firmware upload can be unsuccessful due to firewall or virus protection software.
 
   In this case, try to upload after turning off the firewall or virus protection software.
 
@@ -63,10 +64,12 @@ Firmware upload can be unsuccessful due to firewall or virus protection software
   | **WARNING: DO NOT TURN OFF POWER DURING FIRMWARE UPLOADING IT CAN CAUSE MALFUNCTIONING** |
   |------------------------------------------------------------------------------------------|
 
+----
 ## Reset
 
 Reboot device.
 
+----
 ## Factory Reset
 
 Returns the settings of device to factory default.
