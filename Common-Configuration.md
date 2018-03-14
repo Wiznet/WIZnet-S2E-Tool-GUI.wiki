@@ -41,17 +41,17 @@ Binary files can be found in the [WIZnet github](https://github.com/Wiznet) prod
 
 About WIZ750SR, refer to below links.
 
-**Get WIZ750SR Firmware**
-- [Official release version](https://github.com/Wiznet/WIZ750SR/releases)
-- [Development version](https://github.com/Wiznet/WIZ750SR/tree/master/Projects/S2E_App/bin)
+   **Get WIZ750SR Firmware**
+    - [Official release version](https://github.com/Wiznet/WIZ750SR/releases)
+    - [Development version](https://github.com/Wiznet/WIZ750SR/tree/master/Projects/S2E_App/bin)
 
-  The following pop-up will appear once the firmware upload is complete.
+The following pop-up will appear once the firmware upload is complete.
 
   <img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/config_upload_ok.png" width="45%"></img>
 
 
-  When do device's firmware upload, use TCP port 50002 to upload firmware to device. \
-  Firmware upload can be unsuccessful due to firewall or virus protection software.
+When do device's firmware upload, use TCP port 50002 to upload firmware to device. \
+Firmware upload can be unsuccessful due to firewall or virus protection software.
 
   In this case, try to upload after turning off the firewall or virus protection software.
 
