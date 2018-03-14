@@ -1,3 +1,12 @@
+----
+
+**Getting started guide contents**
+* [Setup](#setup)
+  * [Using excutable file](#using-excutable-file)
+  * [Using Python](#using-python)
+
+----
+
 ## Setup 
 ### Using excutable file (.exe)
 
