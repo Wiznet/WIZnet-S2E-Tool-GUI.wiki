@@ -33,7 +33,7 @@ After changing the setting, press the button to advance the configuration.
     <img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/config_invalid.png" width="50%"></img>
 
 
-## Upload
+## Firmware Upload
 
 You can upload the firmware binary file from 'Upload' button.
 
@@ -56,7 +56,7 @@ Firmware upload can be unsuccessful due to firewall or virus protection software
   In this case, try to upload after turning off the firewall or virus protection software.
 
   Please refer to this guide if still unsuccessful.
-    [Troubleshooting Guide: Firmware cannot be uploaded](#Firmware-cannot-be-uploaded)
+  * [Troubleshooting Guide: Firmware cannot be uploaded](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Troubleshooting-Guide#firmware-cannot-be-uploaded)
 
   The module will not work properly if the firmware is not correctly uploaded.
 
