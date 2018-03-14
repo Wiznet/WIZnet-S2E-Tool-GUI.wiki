@@ -1,3 +1,11 @@
+----
+**Troubleshooting Guide contents**
+* [Common Cases](#Common-Cases)
+  * [Cannot excute configuration tool](#Cannot-excute-configuration-tool)
+  * [Firmware cannot be uploaded](#Firmware-cannot-be-uploaded)
+
+----
+
 ## Common Cases
 
 ### Cannot excute configuration tool
@@ -11,7 +19,7 @@ If the problem persists, try the following step.
 
   * [Setup using python](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Getting-started-guide#using-python)
 
-
+----
 
 ### Firmware cannot be uploaded
 Check if the ping request from PC to module is successful.
