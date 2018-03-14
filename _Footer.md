@@ -1,3 +1,1 @@
-**WIZnet-S2E-Tool-GUI Wiki**
-
-Common Configuration
+WIZnet-S2E-Tool-GUI Wiki | Common Configuration
