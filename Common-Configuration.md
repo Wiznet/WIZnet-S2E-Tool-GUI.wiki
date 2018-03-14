@@ -1,3 +1,14 @@
+----
+
+**Common Configuration contents**
+* [Search](#search)
+* [Setting](#setting)
+* [Firmware Upload](#firmware-upload)
+* [Reset](#reset)
+* [Factory Reset](#factory-reset)
+
+----
+
 ## Search
 
 Open the configuration tool and click the 'Search' button. 
