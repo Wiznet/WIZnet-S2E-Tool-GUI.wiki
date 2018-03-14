@@ -4,9 +4,12 @@ Welcome to the WIZnet-S2E-Tool-GUI wiki!
 ### Configuration Tool Wiki
 * Overview
 * Getting started guide
-* Configuration
+* Common Configuration
   * Search
   * Setting
   * Upload
   * Reset
   * Factory
+* TroubleShooting Guide
+
+
