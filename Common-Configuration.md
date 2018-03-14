@@ -1,6 +1,6 @@
 ## Search
 
-Open the configuration tool and click the search button. 
+Open the configuration tool and click the 'Search' button. 
 
 If the board is turned on and connected to the same network, 
 the MAC address and device name of the searched device can be checked from configuration tool.
@@ -11,19 +11,19 @@ When you click on a device, each of information appears in the right pane.
 
 ## Setting
 
-Setting button is used to apply your configurations.
+'Setting' button is used to apply your configurations. \
 After changing the setting, press the button to advance the configuration.
 
 * configuration setting success
 
-If the setting is performed successfully, you can check the following message displayed.
+  If the setting is performed successfully, you can check the following message displayed.
 
-<img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/config_setok.png" width="45%"></img>
+  <img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/config_setok.png" width="45%"></img>
 
 
 * configuration setting fail
 
-If you get fails, it may be due to the following causes.
+  If you get failure for setting, it may be due to the following causes.
 
   * Invalid command
   
@@ -35,22 +35,32 @@ If you get fails, it may be due to the following causes.
 
 ## Upload
 
-You can upload the firmware binary file from Upload button.
+You can upload the firmware binary file from 'Upload' button.
 
-The following pop-up will appear once the firmware upload is complete.
+Binary files can be found in the [WIZnet github](https://github.com/Wiznet) product repository or [Wizwiki page.](https://wizwiki.net/wiki/doku.php?id=start)
 
-<img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/config_upload_ok.png" width="45%"></img>
+About WIZ750SR, refer to below links.
 
-Use TCP/UDP port 50002 to upload firmware to device. \
-Firmware upload can be unsuccessful due to firewall or virus protection software.
+**Get WIZ750SR Firmware**
+- [Official release version](https://github.com/Wiznet/WIZ750SR/releases)
+- [Development version](https://github.com/Wiznet/WIZ750SR/tree/master/Projects/S2E_App/bin)
 
-In this case, try to upload after turning off the firewall or virus protection software.
+  The following pop-up will appear once the firmware upload is complete.
 
-If the following error occurs, please refer to this guide.
-  [Troubleshooting Guide: Firmware cannot be uploaded](#Firmware-cannot-be-uploaded)
+  <img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/config_upload_ok.png" width="45%"></img>
 
-The module will not work properly if the firmware is not correctly uploaded.
 
+  When do device's firmware upload, use TCP port 50002 to upload firmware to device. \
+  Firmware upload can be unsuccessful due to firewall or virus protection software.
+
+  In this case, try to upload after turning off the firewall or virus protection software.
+
+  Please refer to this guide if still unsuccessful.
+    [Troubleshooting Guide: Firmware cannot be uploaded](#Firmware-cannot-be-uploaded)
+
+  The module will not work properly if the firmware is not correctly uploaded.
+
+  **WARNING: DO NOT TURN OFF POWER DURING FIRMWARE UPLOADING IT CAN CAUSE MALFUNCTIONING**
 
 ## Reset
 
