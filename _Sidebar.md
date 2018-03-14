@@ -1,11 +1,11 @@
 ### Configuration Tool Wiki
 * Overview
 * Getting started guide
-* Common Configuration
+* [Common Configuration](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Common-Configuration)
   * [Search](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Common-Configuration#search)
-  * Setting
-  * Upload
-  * Reset
-  * Factory
+  * [Setting](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Common-Configuration#setting)
+  * [Upload](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Common-Configuration#upload)
+  * [Reset](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Common-Configuration#reset)
+  * [Factory](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Common-Configuration#factory)
 * TroubleShooting Guide
 
