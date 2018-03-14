@@ -2,7 +2,7 @@
 
 **Getting started guide contents**
 * [Setup](#setup)
-  * [Using excutable file](#using-excutable-file)
+  * [Using excutable file](#using-excutable-file-exe)
   * [Using Python](#using-python)
 
 ----
