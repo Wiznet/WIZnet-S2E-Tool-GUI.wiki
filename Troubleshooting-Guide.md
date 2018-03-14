@@ -1,6 +1,6 @@
 ----
 **Troubleshooting Guide contents**
-* [Common Cases](#common-Cases)
+* [Common Cases](#common-cases)
   * [Cannot excute configuration tool](#cannot-excute-configuration-tool)
   * [Firmware cannot be uploaded](#firmware-cannot-be-uploaded)
 
