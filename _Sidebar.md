@@ -2,7 +2,7 @@
 * Overview
 * Getting started guide
 * Common Configuration
-  * Search
+  * [Search](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Common-Configuration#search)
   * Setting
   * Upload
   * Reset
