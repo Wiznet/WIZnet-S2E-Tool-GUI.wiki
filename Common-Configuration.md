@@ -60,7 +60,8 @@ Firmware upload can be unsuccessful due to firewall or virus protection software
 
   The module will not work properly if the firmware is not correctly uploaded.
 
-  **WARNING: DO NOT TURN OFF POWER DURING FIRMWARE UPLOADING IT CAN CAUSE MALFUNCTIONING**
+  | **WARNING: DO NOT TURN OFF POWER DURING FIRMWARE UPLOADING IT CAN CAUSE MALFUNCTIONING** |
+  |------------------------------------------------------------------------------------------|
 
 ## Reset
 
