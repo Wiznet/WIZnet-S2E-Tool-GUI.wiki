@@ -1,0 +1,28 @@
+## Conmmon Cases
+
+### Configuration tool cannot excute
+
+If virus protection(antivirus) software is installed or your PC, \
+The configuration tool may not be able to run normally.
+
+In this case, try to excute after turning off the virus protection software.
+
+If the problem persists, try the following step.
+
+  * [Setup using python](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Getting-started-guide#using-python)
+
+
+
+### Firmware cannot be uploaded
+Check if the ping request from PC to module is successful.
+(When using Windows)
+1) Run > Enter 'cmd' (windows command line)
+
+   ![Entering 'cmd' command on Windows Run](https://wizwiki.net/wiki/lib/exe/fetch.php?w=400&tok=0c5e2f&media=products:wiz750sr:troubleshooting:windows_cmd.png)
+
+
+2) ping 192.168.xxx.xxx (enter the allocated IP address)
+3) Check response
+
+   ![Ping request / reply success](https://wizwiki.net/wiki/lib/exe/fetch.php?w=500&tok=b90a1d&media=products:wiz750sr:troubleshooting:ping_success_0.png)
+   ![Ping request / reply failed](https://wizwiki.net/wiki/lib/exe/fetch.php?w=500&tok=45d057&media=products:wiz750sr:troubleshooting:ping_failed_0.png)
