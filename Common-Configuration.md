@@ -30,7 +30,7 @@ After changing the setting, press the button to advance the configuration.
 
   If the setting is performed successfully, you can check the following message displayed.
 
-  <img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/config_setok.png" width="45%"></img>
+  <img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/config_setok.png" width="40%"></img>
 
 
 * configuration setting fail
@@ -42,7 +42,7 @@ After changing the setting, press the button to advance the configuration.
     This occurs when an out-of-range value or an invalid value is entered. \
     You can check the parameter that caused the error from the pop-up.
 
-    <img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/config_invalid.png" width="50%"></img>
+    <img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/config_invalid.png" width="40%"></img>
 
 ----
 ## Firmware Upload
@@ -59,7 +59,7 @@ About WIZ750SR, refer to below links.
 
   The following pop-up will appear once the firmware upload is complete.
 
-  <img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/config_upload_ok.png" width="45%"></img>
+  <img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/config_upload_ok.png" width="35%"></img>
 
 
   When do device's firmware upload, use TCP port 50002 to upload firmware to the device. \
