@@ -42,7 +42,7 @@ After changing the setting, press the button to advance the configuration.
     This occurs when an out-of-range value or an invalid value is entered. \
     You can check the parameter that caused the error from the pop-up.
 
-    <img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/config_invalid.png" width="40%"></img>
+    <img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/config_invalid.png" width="30%"></img>
 
 ----
 ## Firmware Upload
