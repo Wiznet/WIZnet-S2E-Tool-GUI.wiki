@@ -15,7 +15,7 @@ You can download Windows executable file from [release page.](https://github.com
 When the download is complete, run the Configuration Tool. \
 You can see the main screen as shown in the following figure.
 
-<img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/wizconfigv0.2.png" width="85%"></img>
+<img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/wizconfig_main.png" width="85%"></img>
 
 
 If not, please refer to the following.
