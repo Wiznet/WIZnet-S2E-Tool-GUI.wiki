@@ -35,12 +35,12 @@ After changing the setting, press the button to advance the configuration.
 
 * configuration setting fail
 
-  If you get failure for setting, it may be due to the following causes.
+  If you get the failure for setting, it may be due to the following causes.
 
   * Invalid command
   
     This occurs when an out-of-range value or an invalid value is entered. \
-    You can check the parameter that caused the error from pop-up.
+    You can check the parameter that caused the error from the pop-up.
 
     <img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/config_invalid.png" width="50%"></img>
 
@@ -62,7 +62,7 @@ About WIZ750SR, refer to below links.
   <img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/config_upload_ok.png" width="45%"></img>
 
 
-  When do device's firmware upload, use TCP port 50002 to upload firmware to device. \
+  When do device's firmware upload, use TCP port 50002 to upload firmware to the device. \
   Firmware upload can be unsuccessful due to firewall or virus protection software.
 
   In this case, try to upload after turning off the firewall or virus protection software.
@@ -78,10 +78,10 @@ About WIZ750SR, refer to below links.
 ----
 ## Reset
 
-Reboot device.
+Reboot the device.
 
 ----
 ## Factory Reset
 
-Returns the settings of device to factory default.
+Returns the settings of the device to factory default.
 Then the module will automatically reboot.
