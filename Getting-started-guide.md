@@ -25,17 +25,17 @@ If not, please refer to the following.
 ----
 ### Using Python
 
-If you do not want to use an executable file or have trouble for using the executable file,
-
+If you are having trouble using an executable file or you are using a different OS such as Linux and MAC OS,
 you can run the configuration tool directly using Python.
 
 **Step 1. Install Python 3**
 Configuration Tool works on python version 3.x.
-If you don't have Python, refer to [Python download page](https://www.python.org/downloads/)
+If you don't have Python, refer to [Python download page.](https://www.python.org/downloads/)
 
 When installing Python, be sure to **check 'Add Python 3.X to PATH'** on the first screen.
 
 <img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/install_python.png" width="60%"></img>
+<Python3 install on windows>
 
 
 **Step 2. Install python package**
@@ -45,6 +45,10 @@ Next, install the required python packages.
   Run > Enter 'cmd' (windows command prompt)
 
   `pip install pyqt5`
+
+or,
+
+  `pip install -r requirements.txt`
 
   <img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/pyqt5_install_cmd.png" width="75%"></img>
 
