@@ -25,7 +25,8 @@ If not, please refer to the following.
 ----
 ### Using Python
 
-If you do not want to use an executable file or have trouble for using the executable file, \ 
+If you do not want to use an executable file or have trouble for using the executable file,
+
 you can run the configuration tool directly using Python.
 
 **Step 1. Install Python 3**
