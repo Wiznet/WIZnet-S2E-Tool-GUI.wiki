@@ -18,7 +18,7 @@ the MAC address and device name of the searched device can be checked from confi
 
 When you click on a device, each of information appears in the right pane.
 
-<img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/config_search.png" width="90%"></img>
+<img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/wizconfig_main.png" width="90%"></img>
 
 ----
 ## Setting
@@ -74,10 +74,9 @@ About WIZ750SR, refer to below links.
     - [Official release version](https://github.com/Wiznet/WIZ750SR/releases)
     - [Development version](https://github.com/Wiznet/WIZ750SR/tree/master/Projects/S2E_App/bin)
 
-  The following pop-up will appear once the firmware upload is complete.
+  The following pop-up will appear if the firmware upload is complete.
 
   <img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/config_upload_ok.png" width="35%"></img>
-
 
   When do device's firmware upload, use TCP port 50002 to upload firmware to the device. \
   Firmware upload can be unsuccessful due to firewall or virus protection software.
@@ -95,10 +94,24 @@ About WIZ750SR, refer to below links.
 ----
 ## Reset
 
-Reboot the device.
+This is for reboot the device.
+
+If you press 'Reset' button, the confirmation window will appear like below. 
+
+<img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/config_reset.png" width="35%"></img>
+
+Press 'Yes' button to reboot.
 
 ----
 ## Factory Reset
 
-Returns the settings of the device to factory default.
-Then the module will automatically reboot.
+This is for initializes the device to the factory default state.
+**Factory reset will reset all settings.**
+
+If you press 'Factory' button, the confirmation window will appear like below. 
+
+<img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/config_factory.png" width="35%"></img>
+
+Press 'Yes' button to proceed factory reset.
+
+The device will automatically reboot after factory reset.
