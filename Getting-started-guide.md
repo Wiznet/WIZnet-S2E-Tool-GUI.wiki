@@ -3,8 +3,9 @@
 **Getting started guide contents**
 * [Configuration tool setup](#configuration-tool-setup)
   * [Using excutable file (only windows)](#using-excutable-file-exe)
-  * [Using Python (Windows)](#using-python-Windows)
-  * [Using Python (Linux)](#using-python-Linux)
+  * Using Python
+    * [Windows](#using-python-windows)
+    * [Linux](#using-python-linux)
 
 ----
 
