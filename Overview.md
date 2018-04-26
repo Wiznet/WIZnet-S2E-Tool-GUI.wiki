@@ -8,7 +8,7 @@
 **WIZnet-S2E-Tool-GUI** is configuration tool for WIZnet S2E devices. \
 Python interpreter based and it is platform independent. It works on version 3.6 python.
 
-![](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/wizconfigv0.2.png?raw=true)
+![](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/wizconfig_main.png?raw=true)
 
 ----
 
