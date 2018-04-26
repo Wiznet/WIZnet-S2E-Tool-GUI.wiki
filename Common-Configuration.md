@@ -37,7 +37,7 @@ After changing the setting, press the button to advance the configuration.
   The device is responding but the response is not normal.
   (Incorrect response or include error message)
 
-  <img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/config_set_warning.png" width="40%"></img>
+  <img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/config_set_warning.png" width="45%"></img>
 
   In this case, check the following.
 
