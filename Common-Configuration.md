@@ -32,10 +32,27 @@ After changing the setting, press the button to advance the configuration.
 
   <img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/config_setok.png" width="40%"></img>
 
+* configuration setting warning
+
+  The device is responding but the response is not normal.
+  (Incorrect response or include error message)
+
+  <img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/config_set_warning.png" width="40%"></img>
+
+  In this case, check the following.
+
+  * Device's firmware version
+    
+    If the device's firmware is old version, there may be a compatibility problem. 
+    Then please use the latest firmware version.
 
 * configuration setting fail
 
-  If you get the failure for setting, it may be due to the following causes.
+  <img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/config_set_failed.png" width="40%"></img>
+
+  This occurs when no response from the device after setting.
+
+  If you get the failure message, it may be due to the following causes.
 
   * Invalid command
   
