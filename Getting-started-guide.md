@@ -29,6 +29,7 @@ If you are having trouble using an executable file or you are using a different 
 you can run the configuration tool directly using Python.
 
 **Step 1. Install Python 3**
+
 Configuration Tool works on python version 3.x.
 If you don't have Python, refer to [Python download page.](https://www.python.org/downloads/)
 
