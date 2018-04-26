@@ -48,7 +48,7 @@ After changing the setting, press the button to advance the configuration.
 
 * configuration setting fail
 
-  <img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/config_set_failed.png" width="40%"></img>
+  <img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/config_set_failed.png" width="30%"></img>
 
   This occurs when no response from the device after setting.
 
@@ -110,7 +110,7 @@ This is for initializes the device to the factory default state.
 
 If you press 'Factory' button, the confirmation window will appear like below. 
 
-<img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/config_factory.png" width="35%"></img>
+<img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/config_factory.png" width="45%"></img>
 
 Press 'Yes' button to proceed factory reset.
 
