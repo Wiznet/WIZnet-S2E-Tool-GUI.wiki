@@ -108,4 +108,4 @@ Run the tool using python.
 
 `python main_gui.py`
 
-<img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/wizconfig_linux.png" width="70%"></img>
+<img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/wizconfig_linux_2.png" width="70%"></img>
