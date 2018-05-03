@@ -47,10 +47,6 @@ Next, install the required python packages.
 
   Run > Enter 'cmd' (windows command prompt)
 
-  `pip install pyqt5`
-
-or,
-
   `pip install -r requirements.txt`
 
   <img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/pyqt5_install_cmd.png" width="75%"></img>
