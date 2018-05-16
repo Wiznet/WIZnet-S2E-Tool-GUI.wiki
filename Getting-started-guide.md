@@ -46,10 +46,10 @@ When installing Python, be sure to **check 'Add Python 3.X to PATH'** on the fir
 Next, install the required python packages.
 
   Run > Enter 'cmd' (windows command prompt)
+  > Install the package
 
   `pip install -r requirements.txt`
 
-  <img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/pyqt5_install_cmd.png" width="75%"></img>
 
 **Step 3. Execute configuration tool**
 
