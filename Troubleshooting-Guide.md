@@ -11,14 +11,16 @@
 
 ### Devices is not searched
 
-comming soon.
+Comming soon.
+
+----
 
 ### Cannot excute configuration tool
 
 If virus protection(antivirus) software is installed or your PC, \
 The configuration tool may not be able to run normally.
 
-In this case, try to excute after turning off the virus protection software.
+In this case, try to execute after turning off the virus protection software.
 
 If the problem persists, try the following step.
 
