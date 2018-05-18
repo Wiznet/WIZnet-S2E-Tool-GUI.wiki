@@ -1,12 +1,17 @@
 ----
 **Troubleshooting Guide contents**
 * [Common Cases](#common-cases)
+  * [Devices is not searched](#devices-is-not-searched)
   * [Cannot excute configuration tool](#cannot-excute-configuration-tool)
   * [Firmware cannot be uploaded](#firmware-cannot-be-uploaded)
 
 ----
 
 ## Common Cases
+
+### Devices is not searched
+
+comming soon.
 
 ### Cannot excute configuration tool
 
