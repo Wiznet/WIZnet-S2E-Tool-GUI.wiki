@@ -30,7 +30,7 @@ If not, please refer to the following.
 If you are having trouble using an executable file or you are using a different OS such as Linux and MAC OS,
 you can run the configuration tool directly using Python.
 
-**Step 1. Install Python 3**
+**1) Install Python 3**
 
 Configuration Tool works on python version 3.x.
 If you don't have Python, refer to [Python download page.](https://www.python.org/downloads/)
@@ -41,7 +41,7 @@ When installing Python, be sure to **check 'Add Python 3.X to PATH'** on the fir
 <Python3 install on windows>
 
 
-**Step 2. Install python package**
+**2) Install python package**
 
 Next, install the required python packages.
 
@@ -51,7 +51,7 @@ Next, install the required python packages.
   `pip install -r requirements.txt`
 
 
-**Step 3. Execute configuration tool**
+**3) Execute configuration tool**
 
 Download entire source code from [WIZnet-S2E-Tool-GUI GitHub page.](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI)
 
@@ -71,7 +71,7 @@ The command prompt window is used for loading, and when loading is completed, th
 ----
 ### Using Python (Linux)
 
-#### Check the python version
+#### 1) Check the python version
 
 The Configuration Tool works on python version 3.x.
 
@@ -88,7 +88,7 @@ you can either **change the default version** or, just **use the 'python3' comma
 `$ python3 --version`
 
 
-#### Install the package
+#### 2) Install the package
 
 Install the required package for using Configuration Tool.
 
@@ -98,7 +98,7 @@ If current version is python2, use 'pip3'.
 
 `pip3 install -r requirements.txt`
 
-#### Run
+#### 3) Run
 
 Run the tool using python.
 
