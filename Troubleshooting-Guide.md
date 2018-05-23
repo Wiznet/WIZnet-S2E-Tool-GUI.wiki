@@ -17,7 +17,7 @@ Comming soon.
 
 ### Cannot excute configuration tool
 
-If virus protection(antivirus) software is installed or your PC, \
+Due to blockages by antivirus programs or other environmental factors,
 The configuration tool may not be able to run normally.
 
 In this case, try to execute after turning off the virus protection software.
