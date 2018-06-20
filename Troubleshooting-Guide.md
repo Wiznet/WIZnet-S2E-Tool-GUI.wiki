@@ -3,7 +3,7 @@
 * [Common Cases](#common-cases)
   * [Devices is not searched](#devices-is-not-searched)
   * [Cannot excute configuration tool](#cannot-excute-configuration-tool)
-  * [Cannot excute configuration tool](#cannot-excute-configuration-tool-another-way)
+  * [Cannot excute configuration tool: another way](#cannot-excute-configuration-tool-another-way)
   * [Firmware cannot be uploaded](#firmware-cannot-be-uploaded)
 
 ----
