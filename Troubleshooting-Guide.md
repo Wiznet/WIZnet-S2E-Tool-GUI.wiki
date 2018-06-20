@@ -3,7 +3,6 @@
 * [Common Cases](#common-cases)
   * [Devices is not searched](#devices-is-not-searched)
   * [Cannot excute configuration tool](#cannot-excute-configuration-tool)
-  * [Cannot excute configuration tool: another way](#cannot-excute-configuration-tool-another-way)
   * [Firmware cannot be uploaded](#firmware-cannot-be-uploaded)
 
 ----
@@ -16,7 +15,7 @@ Comming soon.
 
 ----
 
-### Cannot excute configuration tool
+### Cannot execute configuration tool
 
 Due to blockages by antivirus programs or other environmental factors,
 The configuration tool may not be able to run normally.
