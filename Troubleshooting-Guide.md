@@ -3,6 +3,7 @@
 * [Common Cases](#common-cases)
   * [Devices is not searched](#devices-is-not-searched)
   * [Cannot excute configuration tool](#cannot-excute-configuration-tool)
+  * [Cannot excute configuration tool](#cannot-excute-configuration-tool-another-way)
   * [Firmware cannot be uploaded](#firmware-cannot-be-uploaded)
 
 ----
@@ -26,7 +27,9 @@ If the problem persists, try the following step.
 
   * [Setup using python](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Getting-started-guide#using-python)
 
-### Other way
+----
+
+### Cannot excute configuration tool: Another way
 
 **1) Search for Python package installation path**
 
