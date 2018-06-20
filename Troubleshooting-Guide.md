@@ -26,6 +26,29 @@ If the problem persists, try the following step.
 
   * [Setup using python](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Getting-started-guide#using-python)
 
+### Other way
+
+**1) Search for Python package installation path**
+
+Open the CMD, and write the below command for find path.
+
+`> python -m site --user-site`
+
+Result ex)
+
+* C:\Users\name\AppData\Roaming\Python\Python36\site-packages
+* C:\Python36\lib\site-packages
+
+**2) Add path to system environment variables**
+
+_python package path_\PyQt5\Qt\plugins\platforms
+
+Ex) 
+
+* C:\Users\username\AppData\Roaming\Python\Python36\site-packages\PyQt5\Qt\plugins\platforms
+* C:\Python36\lib\site-packages\PyQt5\Qt\plugins\platforms
+
+
 ----
 
 ### Firmware cannot be uploaded
@@ -41,3 +64,4 @@ Check if the ping request from PC to module is successful.
 
    ![Ping request / reply success](https://wizwiki.net/wiki/lib/exe/fetch.php?w=500&tok=b90a1d&media=products:wiz750sr:troubleshooting:ping_success_0.png)
    ![Ping request / reply failed](https://wizwiki.net/wiki/lib/exe/fetch.php?w=500&tok=45d057&media=products:wiz750sr:troubleshooting:ping_failed_0.png)
+
