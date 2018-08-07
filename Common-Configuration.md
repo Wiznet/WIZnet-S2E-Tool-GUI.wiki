@@ -71,6 +71,7 @@ Binary files can be found in the [WIZnet github](https://github.com/Wiznet) prod
 About WIZ750SR, refer to below links.
 
   **Get WIZ750SR Firmware**
+
     - [Official release version](https://github.com/Wiznet/WIZ750SR/releases)
     - [Development version](https://github.com/Wiznet/WIZ750SR/tree/master/Projects/S2E_App/bin)
 
