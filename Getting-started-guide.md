@@ -48,7 +48,9 @@ Next, install the required python packages.
   Run > Enter 'cmd' (windows command prompt)
   > Install the package
 
-  `pip install -r requirements.txt`
+  ```
+  pip install -r requirements.txt
+  ```
 
 
 **3) Execute configuration tool**
@@ -61,14 +63,16 @@ Uncompress the downloaded source and open the folder, **run 'cmd' in that path**
 
 now, run the configuration tool with the following command.
 
-`python main_gui.py`
-
+```
+python main_gui.py
+```
 
 The command prompt window is used for loading, and when loading is completed, the GUI configuration tool is executed.
 
 <img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/python_excute_gui.png" width="75%"></img>
 
 ----
+
 ### Using Python (Linux)
 
 #### 1) Check the python version
@@ -92,16 +96,22 @@ you can either **change the default version** or, just **use the 'python3' comma
 
 Install the required package for using Configuration Tool.
 
-`pip install -r requirements.txt`
+```
+pip install -r requirements.txt
+```
 
 If current version is python2, use 'pip3'.
 
-`pip3 install -r requirements.txt`
+```
+pip3 install -r requirements.txt
+```
 
 #### 3) Run
 
 Run the tool using python.
 
-`python main_gui.py`
+```
+python main_gui.py
+```
 
 <img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/wizconfig_linux_2.png" width="70%"></img>
