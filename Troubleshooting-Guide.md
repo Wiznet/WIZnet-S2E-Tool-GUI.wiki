@@ -11,7 +11,35 @@
 
 ### Devices is not searched
 
-Comming soon.
+First, you need to know how you have connected your PC to your device. There are two ways to connect.
+
+  1) Direct connection
+  2) Connection via AP
+
+For case 1), you need to check that the PC network settings are correct.
+
+You cannot receive IP automatically in direct connection, so you have to set it yourself.
+
+Below is an example of PC network settings.
+
+- IP address: 192.168.11.3
+- Gateway: 192.168.11.1
+- Subnet mask: 255.255.255.0
+
+Next, common to check are as follows.
+
+#### Firewall issues
+
+: When a packet is not sent or received by a firewall
+  
+  - Do search after disabling firewall 
+  - If you can search device after the firewall turn off, the corresponding port inbound/outbound rule setting
+
+#### If using multiple network adapters
+
+: When using an additional network other than default Ethernet, such as WiFi or Virtual machine, packet forwarding error may occur according to priority
+
+  - Disable other interfaces except for default Ethernet network.
 
 ----
 
