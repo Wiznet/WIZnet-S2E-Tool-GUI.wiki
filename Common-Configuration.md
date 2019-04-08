@@ -14,11 +14,11 @@
 Open the configuration tool and click the 'Search' button. 
 
 If the board is turned on and connected to the same network, 
-the MAC address and device name of the searched device can be checked from configuration tool.
+the MAC address and device name of the searched device can be checked from the configuration tool.
 
 When you click on a device, each of information appears in the right pane.
 
-<img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/wizconfig_main.png" width="90%"></img>
+<img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/wizconfig_main_V1.0.0.png" width="90%"></img>
 
 ----
 ## Setting
@@ -96,9 +96,9 @@ About WIZ750SR, refer to below links.
 ----
 ## Reset
 
-This is for reboot the device.
+Option for reboot the device.
 
-If you press 'Reset' button, the confirmation window will appear like below. 
+If you press the 'Reset' button, the confirmation window will appear like below. 
 
 <img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/config_reset.png" width="35%"></img>
 
@@ -110,10 +110,10 @@ Press 'Yes' button to reboot.
 This is for initializes the device to the factory default state.
 **Factory reset will reset all settings.**
 
-If you press 'Factory' button, the confirmation window will appear like below. 
+If you press the 'Factory' button, the confirmation window will appear like below. 
 
 <img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/config_factory.png" width="45%"></img>
 
 Press 'Yes' button to proceed factory reset.
 
-The device will automatically reboot after factory reset.
+The device will automatically reboot after the factory reset.
