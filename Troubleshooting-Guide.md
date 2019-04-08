@@ -1,15 +1,13 @@
 ----
 **Troubleshooting Guide contents**
-* [Common Cases](#common-cases)
-  * [Devices is not searched](#devices-is-not-searched)
-  * [Cannot execute configuration tool](#cannot-execute-configuration-tool)
-  * [Firmware cannot be uploaded](#firmware-cannot-be-uploaded)
+
+* [Devices is not searched](#devices-is-not-searched)
+* [Cannot execute configuration tool](#cannot-execute-configuration-tool)
+* [Firmware cannot be uploaded](#firmware-cannot-be-uploaded)
 
 ----
 
-## Common Cases
-
-### Devices is not searched
+# Devices is not searched
 
 First, you need to know how you have connected your PC to your device. There are two ways to connect.
 
@@ -28,14 +26,14 @@ Below is an example of PC network settings.
 
 Next, common to check are as follows.
 
-#### Firewall issues
+## Firewall issues
 
 : When a packet is not sent or received by a firewall
   
   - Do search after disabling firewall 
   - If you can search device after the firewall turn off, the corresponding port inbound/outbound rule setting
 
-#### If using multiple network adapters
+## If using multiple network adapters
 
 : When using an additional network other than default Ethernet, such as WiFi or Virtual machine, packet forwarding error may occur according to priority
 
@@ -43,7 +41,7 @@ Next, common to check are as follows.
 
 ----
 
-### Cannot execute configuration tool
+# Cannot execute configuration tool
 
 Due to blockages by antivirus programs or other environmental factors,
 The configuration tool may not be able to run normally.
@@ -56,7 +54,7 @@ If the problem persists, try the following step.
 
 ----
 
-### Cannot excute configuration tool: Another way
+## Cannot excute configuration tool: Another way
 
 **1) Search for Python package installation path**
 
@@ -81,7 +79,7 @@ Ex)
 
 ----
 
-### Firmware cannot be uploaded
+# Firmware cannot be uploaded
 Check if the ping request from PC to module is successful.
 (When using Windows)
 1) Run > Enter 'cmd' (windows command line)
