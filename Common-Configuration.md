@@ -18,7 +18,7 @@ the MAC address and device name of the searched device can be checked from the c
 
 When you click on a device, each of information appears in the right pane.
 
-<img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/wizconfig_main_V1.0.0.png" width="90%"></img>
+<img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/wizconfig_main_V1.0.0.png" width="100%"></img>
 
 ----
 ## Setting
