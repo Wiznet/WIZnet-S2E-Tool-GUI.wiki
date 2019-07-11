@@ -1,9 +1,13 @@
 ----
 **Troubleshooting Guide contents**
 
-* [Devices is not searched](#devices-is-not-searched)
-* [Cannot execute configuration tool](#cannot-execute-configuration-tool)
-* [Firmware cannot be uploaded](#firmware-cannot-be-uploaded)
+- [Devices is not searched](#Devices-is-not-searched)
+  - [Firewall issues](#Firewall-issues)
+  - [If using multiple network adapters](#If-using-multiple-network-adapters)
+  - [Other cases](#Other-cases)
+- [Cannot execute configuration tool](#Cannot-execute-configuration-tool)
+  - [Cannot excute configuration tool: Another way](#Cannot-excute-configuration-tool-Another-way)
+- [Firmware cannot be uploaded](#Firmware-cannot-be-uploaded)
 
 ----
 
@@ -43,9 +47,13 @@ Next, common to check are as follows.
 ### If the Search ID code is set
 
 By default, the search ID code is not set in the S2E module.
-But Sometimes, set and forget the Search ID code while using the module.
+But Sometimes, set and forget the Search ID code while using the device.
 
-In this case, enter the search ID code and proceed the search.
+In this case, the following problem will appear.
+
+* Ping to the device is working, but search not working.
+
+In the left side of the configuration tool, enter the code in the search id code field and proceed with the search.
 
 ----
 
