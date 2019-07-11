@@ -29,7 +29,6 @@ Next, common to check are as follows.
 ## Firewall issues
 
 : When a packet is not sent or received by a firewall
-  
   - Do search after disabling firewall 
   - If you can search device after the firewall turn off, the corresponding port inbound/outbound rule setting
 
@@ -37,7 +36,16 @@ Next, common to check are as follows.
 
 : When using an additional network other than default Ethernet, such as WiFi or Virtual machine, packet forwarding error may occur according to priority
 
-  - Disable other interfaces except for default Ethernet network.
+  - Disable other interfaces except for the default Ethernet network.
+
+## Other cases
+
+### If the Search ID code is set
+
+By default, the search ID code is not set in the S2E module.
+But Sometimes, set and forget the Search ID code while using the module.
+
+In this case, enter the search ID code and proceed the search.
 
 ----
 
