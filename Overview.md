@@ -51,7 +51,7 @@ Python interpreter based and it is platform independent. It works on version 3.6
 
 ## Layout
 
-<img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/gui_layout.png" width="85%"></img>
+<img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/gui_layout.png" width="100%"></img>
 
 ### ① Icon menu
 Device configuration: search, setting, upload, reset, factory
@@ -59,7 +59,7 @@ Setup save/load: save config, load config
 ETC: DevManager, Firewall, Exit
 
 ### ② Device list table
-Lists of searched devices is displayed in the table from network.
+Lists of searched devices are displayed in the table from the network.
 
 ### ③ Search method
 You can set the search method. The default setting is UDP broadcast.
