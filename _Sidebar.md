@@ -11,7 +11,6 @@
 * [Features](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Features_en)
 * [FAQ](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/FAQ_en)
 
-----
 
 ### Configuration Tool Wiki [한글]
 * [Overview](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Overview_ko)

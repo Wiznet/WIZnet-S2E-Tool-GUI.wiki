@@ -1,4 +1,4 @@
-----
+
 **FAQ contents**
 
 - [Devices is not searched](#devices-is-not-searched)
@@ -10,7 +10,7 @@
   - [Cannot excute configuration tool: Another way](#cannot-excute-configuration-tool-another-way)
 - [Firmware cannot be uploaded](#firmware-cannot-be-uploaded)
 
-----
+
 
 # Devices is not searched
 
@@ -56,7 +56,7 @@ In this case, the following problem will appear.
 
 In the left side of the configuration tool, enter the code in the search id code field and proceed with the search.
 
-----
+
 
 # Cannot execute configuration tool
 
@@ -69,7 +69,7 @@ If the problem persists, try the following step.
 
   * [Setup using python](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Getting-started-guide#using-python)
 
-----
+
 
 ## Cannot excute configuration tool: Another way
 
@@ -94,7 +94,7 @@ Ex)
 * C:\Python36\lib\site-packages\PyQt5\Qt\plugins\platforms
 
 
-----
+
 
 # Firmware cannot be uploaded
 Check if the ping request from PC to module is successful.

@@ -1,13 +1,11 @@
-----
 
 **Common Configuration contents**
-* [Search](#search)
-* [Setting](#setting)
-* [Firmware Upload](#firmware-upload)
-* [Reset](#reset)
-* [Factory Reset](#factory-reset)
+- [Search](#search)
+- [Setting](#setting)
+- [Firmware Upload](#firmware-upload)
+- [Reset](#reset)
+- [Factory Reset](#factory-reset)
 
-----
 
 ## Search
 
@@ -20,7 +18,6 @@ When you click on a device, each of information appears in the right pane.
 
 <img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/wizconfig_main_V1.0.0.png" width="100%"></img>
 
-----
 ## Setting
 
 'Setting' button is used to apply your configurations. \
@@ -61,7 +58,7 @@ After changing the setting, press the button to advance the configuration.
 
     <img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/config_invalid.png" width="30%"></img>
 
-----
+
 ## Firmware Upload
 
 You can upload the firmware binary file from 'Upload' button.
@@ -91,9 +88,8 @@ About WIZ750SR, refer to below links.
   The module will not work properly if the firmware is not correctly uploaded.
 
   | **WARNING: DO NOT TURN OFF POWER DURING FIRMWARE UPLOADING IT CAN CAUSE MALFUNCTIONING** |
-  |------------------------------------------------------------------------------------------|
+  | ---------------------------------------------------------------------------------------- |
 
-----
 ## Reset
 
 Option for reboot the device.
@@ -104,7 +100,6 @@ If you press the 'Reset' button, the confirmation window will appear like below.
 
 Press 'Yes' button to reboot.
 
-----
 ## Factory Reset
 
 This is for initializes the device to the factory default state.

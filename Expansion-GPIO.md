@@ -1,5 +1,5 @@
 
-----
+
 **Expansion GPIO contents**
 - [Expansion GPIO](#expansion-gpio)
   - [Refresh time](#refresh-time)
@@ -7,7 +7,7 @@
   - [Support devices](#support-devices)
 - [Reference](#reference)
 
-----
+
 
 # Expansion GPIO
 

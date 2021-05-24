@@ -1,4 +1,3 @@
-----
 
 
 **Getting started guide contents**
@@ -7,7 +6,6 @@
   - [Using Python (Windows)](#using-python-windows)
   - [Using Python (Linux)](#using-python-linux)
 
-----
 
 ## Configuration tool 설치 및 실행
 
@@ -78,7 +76,7 @@ python main_gui.py
 
 <img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/python_excute_gui.png" width="75%"></img>
 
-----
+
 
 ### Using Python (Linux)
 
