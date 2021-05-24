@@ -8,9 +8,14 @@
   * [Firmware upload](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Common-Configuration#upload)
   * [Reset](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Common-Configuration#reset)
   * [Factory reset](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Common-Configuration#factory-reset)
-* [TroubleShooting Guide](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Troubleshooting-Guide)
+* [Features](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Features_en)
+* [FAQ](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/FAQ_en)
 
 ----
 
 ### Configuration Tool Wiki [한글]
 * [Overview](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Overview_ko)
+* [Getting started guide](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Getting-started-guide_ko)
+
+* [Features](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Features_ko)
+* [FAQ](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/FAQ_ko)

@@ -1,14 +1,16 @@
 ----
 **Overview contents**
-* [Environment](#environment)
-* [Support Devices](#support-devices)
-* [Layout](#layout)
+- [Environment](#environment)
+- [Support Devices](#support-devices)
 ----
 
 **WIZnet-S2E-Tool-GUI** is configuration tool for WIZnet S2E devices. \
 Python interpreter based and it is platform independent. It works on version 3.6 python.
 
-![](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/wizconfig_main.png?raw=true)
+<!-- ![](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/wizconfig_main.png?raw=true) -->
+
+<img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/wizconfig_main.png" width="80%"></img>
+
 
 ----
 
@@ -35,6 +37,10 @@ Python interpreter based and it is platform independent. It works on version 3.6
 
 ## Support Devices
 
+
+The list of devices supported by WIZnet-S2E-Tool-GUI is as follows.
+
+
 ### 1 Port Serial to Ethernet Module
 - [WIZ750SR](http://wizwiki.net/wiki/doku.php?id=products:wiz750sr:start)
   - [WIZ750SR Github page](https://github.com/Wiznet/WIZ750SR)
@@ -47,30 +53,7 @@ Python interpreter based and it is platform independent. It works on version 3.6
 - [WIZ752SR-120](https://wizwiki.net/wiki/doku.php?id=products:s2e_module:wiz752sr-120:start)
 - [WIZ752SR-125](https://wizwiki.net/wiki/doku.php?id=products:s2e_module:wiz752sr-125:start)
 
-----
+### Pre-programmed MCU
+- [W7500(P)-S2E](http://wizwiki.net/wiki/doku.php?id=products:w7500x-s2e:en)
 
-## Layout
 
-<img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/gui_layout.png" width="100%"></img>
-
-### ① Icon menu
-Device configuration: search, setting, upload, reset, factory
-Setup save/load: save config, load config
-ETC: DevManager, Firewall, Exit
-
-### ② Device list table
-Lists of searched devices are displayed in the table from the network.
-
-### ③ Search method
-You can set the search method. The default setting is UDP broadcast.
-
-### ④ Status bar
-Shows the operating status of the device.
-
-### ⑤ General options
-Check and modify settings
-
-### ⑥ Each channel options
-Options for each channel.
-
-----

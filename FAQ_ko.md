@@ -1,13 +1,14 @@
 ----
-**Troubleshooting Guide contents**
+**FAQ contents**
 
-- [Devices is not searched](#Devices-is-not-searched)
-  - [Firewall issues](#Firewall-issues)
-  - [If using multiple network adapters](#If-using-multiple-network-adapters)
-  - [Other cases](#Other-cases)
-- [Cannot execute configuration tool](#Cannot-execute-configuration-tool)
-  - [Cannot excute configuration tool: Another way](#Cannot-excute-configuration-tool-Another-way)
-- [Firmware cannot be uploaded](#Firmware-cannot-be-uploaded)
+- [Devices is not searched](#devices-is-not-searched)
+  - [Firewall issues](#firewall-issues)
+  - [If using multiple network adapters](#if-using-multiple-network-adapters)
+  - [Other cases](#other-cases)
+    - [If the Search ID code is set](#if-the-search-id-code-is-set)
+- [Cannot execute configuration tool](#cannot-execute-configuration-tool)
+  - [Cannot excute configuration tool: Another way](#cannot-excute-configuration-tool-another-way)
+- [Firmware cannot be uploaded](#firmware-cannot-be-uploaded)
 
 ----
 
@@ -15,8 +16,8 @@
 
 First, you need to know how you have connected your PC to your device. There are two ways to connect.
 
-  1) Direct connection
-  2) Connection via AP
+1) Direct connection
+2) Connection via AP
 
 For case 1), you need to check that the PC network settings are correct.
 
