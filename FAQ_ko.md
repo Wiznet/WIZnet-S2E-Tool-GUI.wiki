@@ -78,7 +78,7 @@ Windows 백신 프로그램 또는 기타 환경 요인에 의한 차단으로 �
 
 이 경우 백신 프로그램을 잠시 끝 상태에서 실행해 주세요.
 
-문제가 지속되면 아래 링크를 참조하여 
+문제가 지속된다면 아래 링크를 참조합니다.
 
   * [Setup using python](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Getting-started-guide#using-python)
 
