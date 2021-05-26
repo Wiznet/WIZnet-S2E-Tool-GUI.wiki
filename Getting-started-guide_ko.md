@@ -11,7 +11,7 @@
 
 ### Using excutable file (.exe)
 
-[Release page.](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/releases)에서 윈도우 용 실행 파일(.exe)을 다운로드 할 수 있습니다.
+[Release page](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/releases)에서 윈도우 용 실행 파일(.exe)을 다운로드 할 수 있습니다.
 
 파일을 다운로드 후 실행합니다.
 
