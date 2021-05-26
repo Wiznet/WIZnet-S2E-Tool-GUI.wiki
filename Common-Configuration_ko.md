@@ -51,8 +51,13 @@ Config Tool을 실행하고 `Search` 버튼을 클릭합니다.
   * 설정 후 디바이스로부터 응답이 없는 경우입니다.
   * 디바이스가 연결된 상태인지 확인해 보세요.
 
+
+* Invalid parameter
+
   <img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/config_invalid.png" width="30%"></img>
 
+  * 설정 값이 잘못 입력되었거나 범위에 맞지 않는 경우입니다.
+  * 팝업 창에서 해당되는 설정을 확인하고 수정 후 다시 시도합니다. 
 
 ## Firmware Upload
 
