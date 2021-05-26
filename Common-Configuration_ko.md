@@ -13,7 +13,7 @@ Config Tool을 실행하고 `Search` 버튼을 클릭합니다.
 
 디바이스가 켜져 있고 동일한 네트워크에 연결되어 있다면 검색된 장치의 MAC 주소와 장치 이름을 확인할 수 있습니다.
 
-장치를 클릭하면 우측 창읙 각 컴포넌트에 현재 장치의 설정 정보가 나타납니다.
+장치를 클릭하면 우측 창의 각 컴포넌트에 현재 장치의 설정 정보가 나타납니다.
 
 
 <img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/wizconfig_main_V1.0.0.png" width="100%"></img>
