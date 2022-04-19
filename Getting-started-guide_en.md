@@ -21,7 +21,7 @@ You can see the main screen as shown in the following figure.
 
 If not, please refer to the following.
 
-  [Troubleshooting Guide: Configuration tool cannot be excute](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Troubleshooting-Guide#cannot-excute-configuration-tool)
+  [Troubleshooting Guide: Configuration tool cannot be execute](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/FAQ_en#cannot-execute-configuration-tool)
 
 ----
 ### Using Python (Windows)

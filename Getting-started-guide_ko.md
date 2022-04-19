@@ -22,7 +22,7 @@ Tool이 정상적으로 실행되면 다음과 같은 화면을 볼 수 있습�
 
 프로그램 실행이 되지 않을 경우, 아래 링크를 참조하세요.
 
-* [Troubleshooting Guide: Configuration tool을 실행할 수 없습니다.](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Troubleshooting-Guide#cannot-excute-configuration-tool)
+* [Troubleshooting Guide: Configuration tool을 실행할 수 없습니다.](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/FAQ_ko#configuration-tool%EC%9D%84-%EC%8B%A4%ED%96%89%ED%95%A0-%EC%88%98-%EC%97%86%EC%8A%B5%EB%8B%88%EB%8B%A4)
 
 
 ### Using Python (Windows)
