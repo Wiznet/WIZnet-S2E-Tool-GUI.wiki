@@ -51,10 +51,10 @@ Expansion GPIO에서 4개 GPIO(GPIO A~D)에 대한 값을 확인하거나 설정
 ## Support devices
 
 * WIZ750SR series
-  * [WIZ750SR Datasheet Part](http://wizwiki.net/wiki/doku.php/products:wiz750sr:datasheet:start#x2_supervisor_jumper_1x6_expansion_gpio_app_boot)
+  * [WIZ750SR Datasheet Part](https://docs.wiznet.io/Product/S2E-Module/WIZ750SR/datasheet#1x2-supervisor-jumper--1x6-expansion-gpio--app-boot)
 * W7500(P)-S2E
 
 
 # Reference
 
-* [WIZ750SR Command Manual: User I/O Settings](http://wizwiki.net/wiki/doku.php/products:wiz750sr:commandmanual:en#user_i_o_settings)
+* [WIZ750SR Command Manual: User I/O Settings](https://docs.wiznet.io/Product/S2E-Module/WIZ750SR/command_manual-EN#user-io-settings)

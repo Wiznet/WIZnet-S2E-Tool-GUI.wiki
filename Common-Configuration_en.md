@@ -64,7 +64,7 @@ After changing the setting, press the button to advance the configuration.
 
 You can upload the firmware binary file from 'Upload' button.
 
-Binary files can be found in the [WIZnet github](https://github.com/Wiznet) product repository or [Wizwiki page.](https://wizwiki.net/wiki/doku.php?id=start)
+Binary files can be found in the [WIZnet github](https://github.com/Wiznet) product repository or [S2E Documnet page.](https://docs.wiznet.io/Product/S2E-Module/s2e_module)
 
 About WIZ750SR, refer to below links.
 

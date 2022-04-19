@@ -65,7 +65,7 @@ Config Tool을 실행하고 `Search` 버튼을 클릭합니다.
 
 **Configuration Tool을 통해 펌웨어를 업로드 할 경우 App 영역 binary만 사용해야 합니다.**
 
->펌웨어 파일은 [WIZnet github](https://github.com/Wiznet) 내 각 제품 repository 또는 [Wizwiki page](https://wizwiki.net/wiki/doku.php?id=start)에서 찾으실 수 있습니다.
+>펌웨어 파일은 [WIZnet github](https://github.com/Wiznet) 내 각 제품 repository 또는 [Document site](https://docs.wiznet.io/Product/S2E-Module/s2e_module)에서 찾으실 수 있습니다.
 
 WIZ750SR series 디바이스의 경우는 아래 링크를 참조하세요.
 

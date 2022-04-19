@@ -122,15 +122,16 @@ Windows 환경에서는 다음과 같은 과정으로 확인할 수 있습니다
 
 1) 실행(`윈도우 키 + R`) > 'cmd' 입력 (Windows command prompt 실행)
 
-  ![Entering 'cmd' command on Windows Run](https://wizwiki.net/wiki/lib/exe/fetch.php?w=400&tok=0c5e2f&media=products:wiz750sr:troubleshooting:windows_cmd.png)
+  ![Entering 'cmd' command on Windows Run](http://wiki.wiznet.io/wiki/lib/exe/fetch.php/products:wiz750sr:troubleshooting:windows_cmd.png)
 
 
 2) `ping 192.168.xxx.xxx`
 
 >디바이스에 설정된 IP를 입력합니다.
 
-1) 응답 여부를 확인합니다.
+3) 응답 여부를 확인합니다.
 
-  ![Ping request / reply success](https://wizwiki.net/wiki/lib/exe/fetch.php?w=500&tok=b90a1d&media=products:wiz750sr:troubleshooting:ping_success_0.png)
-  ![Ping request / reply failed](https://wizwiki.net/wiki/lib/exe/fetch.php?w=500&tok=45d057&media=products:wiz750sr:troubleshooting:ping_failed_0.png)
+  ![Ping request / reply success](http://wiki.wiznet.io/wiki/lib/exe/fetch.php/products:wiz750sr:troubleshooting:ping_success_0.png)
+  ![Ping request / reply failed](http://wiki.wiznet.io/wiki/lib/exe/fetch.php/products:wiz750sr:troubleshooting:ping_failed_0.png)
+
 

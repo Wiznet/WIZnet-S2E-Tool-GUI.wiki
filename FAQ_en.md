@@ -101,12 +101,12 @@ Check if the ping request from PC to module is successful.
 (When using Windows)
 1) Run > Enter 'cmd' (windows command line)
 
-   ![Entering 'cmd' command on Windows Run](https://wizwiki.net/wiki/lib/exe/fetch.php?w=400&tok=0c5e2f&media=products:wiz750sr:troubleshooting:windows_cmd.png)
+   ![Entering 'cmd' command on Windows Run](http://wiki.wiznet.io/wiki/lib/exe/fetch.php/products:wiz750sr:troubleshooting:windows_cmd.png)
 
 
 2) `ping 192.168.xxx.xxx` (enter the allocated IP address)
 3) Check response
 
-   ![Ping request / reply success](https://wizwiki.net/wiki/lib/exe/fetch.php?w=500&tok=b90a1d&media=products:wiz750sr:troubleshooting:ping_success_0.png)
-   ![Ping request / reply failed](https://wizwiki.net/wiki/lib/exe/fetch.php?w=500&tok=45d057&media=products:wiz750sr:troubleshooting:ping_failed_0.png)
+   ![Ping request / reply success](http://wiki.wiznet.io/wiki/lib/exe/fetch.php/products:wiz750sr:troubleshooting:ping_success_0.png)
+   ![Ping request / reply failed](http://wiki.wiznet.io/wiki/lib/exe/fetch.php/products:wiz750sr:troubleshooting:ping_failed_0.png)
 
