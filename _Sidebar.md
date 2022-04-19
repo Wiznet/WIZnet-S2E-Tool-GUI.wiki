@@ -1,6 +1,6 @@
 ### Configuration Tool Wiki [English]
 * [Overview](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Overview_en)
-* [Getting started guide](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Getting-started-guide)
+* [Getting started guide](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Getting-started-guide_en)
 * [Common Configuration](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Common-Configuration_en)
   * [Search](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Common-Configuration_en#search)
   * [Setting](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Common-Configuration_en#setting)
