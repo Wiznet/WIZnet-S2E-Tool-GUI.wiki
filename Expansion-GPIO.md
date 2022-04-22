@@ -57,4 +57,4 @@ Expansion GPIO에서 4개 GPIO(GPIO A~D)에 대한 값을 확인하거나 설정
 
 # Reference
 
-* [WIZ750SR Command Manual: User I/O Settings](https://docs.wiznet.io/Product/S2E-Module/WIZ750SR/command_manual-EN#user-io-settings)
+* [WIZ750SR Command Manual: User I/O Settings](https://docs.wiznet.io/Product/S2E-Module/WIZ750SR/command-manual-EN#user-io-settings)
