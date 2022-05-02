@@ -52,18 +52,40 @@
 ## 여러 개의 네트워크 어댑터를 사용하는 경우
 
 * Wi-Fi, Virtual Machine 용 가상 이더넷 어댑터 등 기본 Ethernet 이외에 여러 개의 네트워크를 사용하는 경우, 네트워크 인터페이스 메트릭(Metric) 우선 순위에 따라 패킷 전달 오류가 발생할 수 있습니다.
+* 먼저, Configuration Tool 좌측 상단의 드랍박스에서 다른 이더넷 어댑터 선택 후, 다시 메인 이더넷 어댑터를 선택하여 사용 설정 후 다시 검색합니다.
+  * 이 때 장치가 검색된다면 장치가 연결된 어댑터의 우선 순위가 낮게 설정되어 있다는 뜻이므로, **아래 방법 중 하나를 선택**하여 조치합니다.
 
-* 이 경우 기본 이더넷 네트워크를 제외한 다른 네트워크 인터페이스를 비활성화 한 뒤 다시 테스트합니다.
+<img src="https://user-images.githubusercontent.com/29771876/166343533-27691d3c-b427-4ab2-a6ff-b018a5cbee70.png" width="80%"></img>
+
+
+### 다른 어댑터를 비활성화 하는 방법
+
+* 기본 이더넷 네트워크를 제외한 다른 네트워크 인터페이스를 비활성화 합니다. 비활성화 한 어댑터는 사용 시 다시 활성화 할 수 있습니다.
+
+<img src="https://user-images.githubusercontent.com/29771876/166343424-26659c05-153c-412a-adf2-e76dcdbe8ca6.png" width="20%"></img>
+
+
+### 네트워크 인터페이스 우선순위를 변경하는 방법
+
+* 기본 이더넷 네트워크 어댑터의 우선순위를 상위로 변경합니다.
+
+<img src="https://user-images.githubusercontent.com/29771876/166343360-c72a4a8c-5146-4d1e-96c6-976d0c1b7efb.png" width="20%"></img>
+
+<img src="https://user-images.githubusercontent.com/29771876/166343366-f2d3002e-65d0-40fa-987c-db673c775283.png" width="90%"></img>
+
+
+
 
 
 ## Other cases
 
 ### Search ID code가 설정된 경우
 
-기본적으로 Search ID code는 S2E 모듈에 설정되어 있지 않습니다.
-그러나 때때로 장치를 사용하는 동안 Search ID code를 설정하고 잊는 경우가 있습니다.
+WIZ75xSR 시리즈의 경우 기본적으로 Search ID code는 설정되어 있지 않습니다.
 
-이 경우 다음과 같은 문제가 나타납니다.
+그러나 때때로 장치를 사용하는 동안 Search ID code를 설정하고 잊어버리는 경우가 있습니다.
+
+이 경우 다음과 같은 증상이 나타납니다.
 
 * 장치에 대한 Ping은 작동하지만 검색은 작동하지 않습니다.
 
