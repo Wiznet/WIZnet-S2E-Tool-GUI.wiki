@@ -33,13 +33,30 @@ Python interpreter based and it is platform independent. It works on version 3.6
 
 
 ### Linux
-- Ubuntu \
-  Not stable yet. This is will be updated soon.
-
-  You can use [CLI configuration tool](https://github.com/Wiznet/WIZnet-S2E-Tool) before new update of GUI Tool.
+- Ubuntu 
   
+WIZnet-S2E-Tool-GUI is worked on **python 3.x** version.
 
+Check the python version with below command
 
+```
+$ python --version
+```
+
+Install:
+
+```
+$ git clone https://github.com/Wiznet/WIZnet-S2E-Tool-GUI
+$ cd WIZnet-S2E-Tool-GUI
+$ sudo pip install -r requirements.txt
+```
+
+Now, run the configuration tool.
+```
+$ python main_gui.py
+```
+
+You can use the [CLI configuration tool](https://github.com/Wiznet/WIZnet-S2E-Tool) also.
 
 ## Support Devices
 
@@ -55,6 +72,11 @@ The list of devices supported by WIZnet-S2E-Tool-GUI is as follows.
 - [WIZ750SR-105](https://docs.wiznet.io/Product/S2E-Module/WIZ750SR-1xx-Series/WIZ750SR-105)
 - [WIZ750SR-110](https://docs.wiznet.io/Product/S2E-Module/WIZ750SR-1xx-Series/WIZ750SR-110)
 - [WIZ107SR](https://docs.wiznet.io/Product/S2E-Module/WIZ107SR) & [WIZ108SR](https://docs.wiznet.io/Product/S2E-Module/WIZ108SR)
+- WIZ5xxSR-RP Series
+  - [WIZ500SR-RP](https://docs.wiznet.io/Product/S2E-Module/WIZ5xxSR-RP-Series/WIZ500SR-RP/overview)
+  - [WIZ505SR-RP](https://docs.wiznet.io/Product/S2E-Module/WIZ5xxSR-RP-Series/WIZ505SR-RP/overview)
+  - [WIZ510SR-RP](https://docs.wiznet.io/Product/S2E-Module/WIZ5xxSR-RP-Series/WIZ510SR-RP/overview)
+
 
 ### 2 Port Serial to Ethernet Module
 

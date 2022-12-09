@@ -14,6 +14,43 @@
 
 
 
+## 사용 환경
+
+### Windows
+- Windows 7
+- Windows 10
+
+  **1440*900 또는 그 이상의 환경에서 사용하는 것을 권장합니다.** 
+
+  실행 파일은 [릴리즈 페이지](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/releases)에서 다운로드 할 수 있습니다.
+
+
+### Linux
+- Ubuntu
+
+WIZnet-S2E-Tool-GUI은 **python 3.6** 이상 버전에서 동작합니다.
+
+아래 커맨드로 버전을 확인할 수 있습니다.
+
+```
+$ python --version
+```
+
+Github repository를 clone 하여 Configuration Tool을 실행합니다.
+
+```
+$ git clone https://github.com/Wiznet/WIZnet-S2E-Tool-GUI
+$ cd WIZnet-S2E-Tool-GUI
+$ sudo pip install -r requirements.txt
+```
+
+```
+$ python main_gui.py
+```
+
+[CLI configuration tool](https://github.com/Wiznet/WIZnet-S2E-Tool)도 사용 가능합니다.
+
+
 ## Support Devices
 
 WIZnet-S2E-Tool-GUI에서 지원하는 제품 리스트는 다음과 같습니다.
@@ -26,6 +63,11 @@ WIZnet-S2E-Tool-GUI에서 지원하는 제품 리스트는 다음과 같습니�
 - [WIZ750SR-105](https://docs.wiznet.io/Product/S2E-Module/WIZ750SR-1xx-Series/WIZ750SR-105)
 - [WIZ750SR-110](https://docs.wiznet.io/Product/S2E-Module/WIZ750SR-1xx-Series/WIZ750SR-110)
 - [WIZ107SR](https://docs.wiznet.io/Product/S2E-Module/WIZ107SR) & [WIZ108SR](https://docs.wiznet.io/Product/S2E-Module/WIZ108SR)
+- WIZ5xxSR-RP Series
+  - [WIZ500SR-RP](https://docs.wiznet.io/Product/S2E-Module/WIZ5xxSR-RP-Series/WIZ500SR-RP/overview)
+  - [WIZ505SR-RP](https://docs.wiznet.io/Product/S2E-Module/WIZ5xxSR-RP-Series/WIZ505SR-RP/overview)
+  - [WIZ510SR-RP](https://docs.wiznet.io/Product/S2E-Module/WIZ5xxSR-RP-Series/WIZ510SR-RP/overview)
+
 
 ### 2 Port Serial to Ethernet Module
 
