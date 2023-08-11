@@ -1,5 +1,6 @@
 
-This guide is for devices that support SSL.
+**This guide is for devices that support SSL.**
+
 Supported devices include:
 
 - WIZ5xxSR-RP Series

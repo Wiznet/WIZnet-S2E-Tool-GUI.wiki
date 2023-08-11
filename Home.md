@@ -19,6 +19,7 @@ If you have any problems using the tool, please report the problem.
   * [Firmware upload](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Common-Configuration_ko#upload)
   * [Reset](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Common-Configuration_ko#reset)
   * [Factory reset](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Common-Configuration_ko#factory-reset)
+* [Upload certificate](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Upload-cert_ko)
 * [Features](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Features_ko)
 * [FAQ](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/FAQ_ko)
 
@@ -33,8 +34,7 @@ If you have any problems using the tool, please report the problem.
   * [Firmware upload](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Common-Configuration_en#upload)
   * [Reset](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Common-Configuration_en#reset)
   * [Factory reset](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Common-Configuration_en#factory-reset)
+* [Upload certificate](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Upload-cert_en)
 * [Features](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Features_en)
 * [FAQ](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/FAQ_en)
-
-
 
