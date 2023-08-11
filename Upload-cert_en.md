@@ -34,11 +34,11 @@ The upload process is as follows
 
 3. Confirm the Upload complete success pop-up.
 
-<img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/certificate-save-success.png" width="80%"></img>
+<img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/certificate-save-success.png" width="40%"></img>
 
 If you get an error message like below, you didn't receive a response from the device.
 
-<img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/certificate-save-fail.png" width="80%"></img>
+<img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/certificate-save-fail.png" width="40%"></img>
 
 * This can happen if the certificate file didn't load properly, or if the certificate contents are incorrect.
 * Uploading while the device is not ready

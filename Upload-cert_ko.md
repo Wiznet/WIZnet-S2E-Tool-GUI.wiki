@@ -19,6 +19,8 @@
 
 >다른 장치에서는 `Certificate manager` 탭이 표시되지 않습니다.
 
+<img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/tab-certificate-manager.png" width="80%"></img>
+
 인증서 파일은 아래 세 유형으로 구분됩니다.
 
 * Root CA
@@ -33,11 +35,11 @@
 
 3. Upload complete 성공 팝업을 확인합니다.
 
-<img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/certificate-save-success.png" width="80%"></img>
+<img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/certificate-save-success.png" width="40%"></img>
 
 에러 메시지가 발생하는 경우는 디바이스로부터 응답을 받지 못한 경우입니다.
 
-<img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/certificate-save-fail.png" width="80%"></img>
+<img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/certificate-save-fail.png" width="40%"></img>
 
 
 * 인증서 파일을 제대로 불러오지 못했거나, 인증서 내용이 올바르지 않은 경우 발생할 수 있습니다.
