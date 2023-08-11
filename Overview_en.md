@@ -7,7 +7,6 @@
   - [1 Port Serial to Ethernet Module](#1-port-serial-to-ethernet-module)
   - [2 Port Serial to Ethernet Module](#2-port-serial-to-ethernet-module)
   - [Pre-programmed MCU](#pre-programmed-mcu)
-  - [Security Serial to Ethernet Module](#security-serial-to-ethernet-module)
 
 
 **WIZnet-S2E-Tool-GUI** is configuration tool for WIZnet S2E devices. \
@@ -85,9 +84,4 @@ The list of devices supported by WIZnet-S2E-Tool-GUI is as follows.
 
 ### Pre-programmed MCU
 - [W7500(P)-S2E](https://docs.wiznet.io/Product/Pre-programmed-MCU/W7500P-S2E/w7500p-s2e-EN)
-
-### Security Serial to Ethernet Module
-
-- [WIZ510SSL](https://docs.wiznet.io/Product/S2E-Module/WIZ510SSL)
-
 

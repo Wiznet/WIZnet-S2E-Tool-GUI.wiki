@@ -76,8 +76,3 @@ WIZnet-S2E-Tool-GUI에서 지원하는 제품 리스트는 다음과 같습니�
 
 ### Pre-programmed MCU
 - [W7500(P)-S2E](https://docs.wiznet.io/Product/Pre-programmed-MCU/W7500P-S2E/w7500p-s2e-EN)
-
-### Security Serial to Ethernet Module
-
-- [WIZ510SSL](https://docs.wiznet.io/Product/S2E-Module/WIZ510SSL)
-

@@ -5,6 +5,8 @@
   - [연결 확인](#연결-확인)
   - [방화벽 문제](#방화벽-문제)
   - [여러 개의 네트워크 어댑터를 사용하는 경우](#여러-개의-네트워크-어댑터를-사용하는-경우)
+    - [다른 어댑터를 비활성화 하는 방법](#다른-어댑터를-비활성화-하는-방법)
+    - [네트워크 인터페이스 우선순위를 변경하는 방법](#네트워크-인터페이스-우선순위를-변경하는-방법)
   - [Other cases](#other-cases)
     - [Search ID code가 설정된 경우](#search-id-code가-설정된-경우)
 - [Configuration tool을 실행할 수 없습니다](#configuration-tool을-실행할-수-없습니다)
@@ -81,7 +83,7 @@
 
 ### Search ID code가 설정된 경우
 
-WIZ75xSR 시리즈의 경우 기본적으로 Search ID code는 설정되어 있지 않습니다.
+기본적으로 Search ID code는 설정되어 있지 않습니다.
 
 그러나 때때로 장치를 사용하는 동안 Search ID code를 설정하고 잊어버리는 경우가 있습니다.
 
@@ -91,7 +93,7 @@ WIZ75xSR 시리즈의 경우 기본적으로 Search ID code는 설정되어 있�
 
 Configuration Tool 화면 좌측의 Search ID code 필드에 코드를 입력하고 검색을 계속합니다.
 
->ID code를 기억하지 못하는 경우 Serial을 통해 장치의 설정을 변경할 수 있습니다. 그렇지 않은 경우, 장치의 펌웨어를 초기화 해야 합니다.
+>ID code를 기억하지 못하는 경우 Serial(AT command mode)을 통해 장치의 설정을 변경할 수 있습니다. 그렇지 않은 경우, 장치의 펌웨어를 초기화 해야 합니다.
 
 
 # Configuration tool을 실행할 수 없습니다
