@@ -14,6 +14,8 @@ Lists the information of searched devices on the network
 ### ④ Search method
 * Device search method
 * Default: UDP broadcast
+* Search retries automatically (up to 3 times) to reduce missed devices
+* Configure retry count and advanced timing options via Search options menu
 ### ⑤ Status bar
 Configuration Tool's working status
 ### ⑥ General options

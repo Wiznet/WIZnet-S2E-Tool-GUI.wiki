@@ -75,6 +75,10 @@ The list of devices supported by WIZnet-S2E-Tool-GUI is as follows.
   - [WIZ500SR-RP](https://docs.wiznet.io/Product/S2E-Module/WIZ5xxSR-RP-Series/WIZ500SR-RP/overview)
   - [WIZ505SR-RP](https://docs.wiznet.io/Product/S2E-Module/WIZ5xxSR-RP-Series/WIZ505SR-RP/overview)
   - [WIZ510SR-RP](https://docs.wiznet.io/Product/S2E-Module/WIZ5xxSR-RP-Series/WIZ510SR-RP/overview)
+- W55RP20-S2E
+- W55RP20-S2E-2CH
+- W232N
+- IP20
 
 
 ### 2 Port Serial to Ethernet Module

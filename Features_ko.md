@@ -15,6 +15,8 @@
 ### ④ Search method
 제품 검색 방법 설정
 Default: UDP broadcast
+* 누락 장비 최소화를 위해 최대 3회 자동 반복 검색
+* Search options 메뉴에서 반복 횟수 및 고급 타이밍 옵션 설정 가능
 ### ⑤ Status bar
 Configuration Tool의 동작 상태 표시
 ### ⑥ General options

@@ -18,6 +18,76 @@ When you click on a device, each of information appears in the right pane.
 
 <img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/wizconfig_main_V1.0.0.png" width="100%"></img>
 
+### Retry Search
+
+The search automatically retries up to 3 times by default, accumulating results across rounds to reduce missed devices.
+The search stops early once the expected device count is reached.
+
+- Configure via: Search options > **Set search retry count**
+
+### Advanced Search Options
+
+Fine-tune search behavior via Search options > **Advanced Search Options**.
+
+#### Search Options
+
+| Setting | Default | Description |
+|---------|---------|-------------|
+| Expected Device Count | 0 | When set to `0`, search always runs the full retry cycle. When set to N, search stops early as soon as N or more devices have been found — useful when you know the exact device count on the network |
+| Max Retry Count | 3 | Number of search rounds. Results from all rounds are merged cumulatively |
+
+#### Broadcast Search Timing (Phase 1)
+
+| Setting | Default | Description |
+|---------|---------|-------------|
+| Broadcast Timeout | 3.0 s | Maximum wait for UDP broadcast responses per round. If no device responds within this window, the round ends and the next retry begins (recommended: 3.0 s normal / 2.0 s fast network / 5.0 s slow network) |
+| Loop Select Timeout | 0.5 s | Wait time after the most recent device response before declaring the round complete. If another response arrives within this window, the timer resets. Increase for legacy or slow-responding devices |
+| Signal Stabilization Delay | 50 ms | PyQt signal queue stabilization wait before emitting the result (0–1000 ms) |
+| Skip Signal Delay *(Experimental)* | Off | Skip stabilization delay — saves ~50 ms but may cause signal queue instability |
+
+**Timing breakdown**
+
+Phase 3 (device info query) runs **once after all retry rounds complete**, not per round.
+There is a **100 ms inter-round delay** between consecutive retry rounds.
+
+- **No device found** — each round waits the full `Broadcast Timeout`:
+  ```
+  Total ≈ Max Retry Count × Broadcast Timeout + (Max Retry Count − 1) × 100 ms inter-round delay
+  ```
+  *Example (3 retries, 3.0 s timeout): 3 × 3.0 + 2 × 0.1 = **9.2 s** (Phase 1 only, no Phase 3)*
+
+- **Devices found** — each round ends shortly after the last response:
+  ```
+  Per round ≈ (time of last response in that round) + Loop Select Timeout
+  Phase 1 total ≈ Σ(round durations) + (rounds − 1) × 100 ms inter-round delay
+  Phase 3 ≈ slowest single device query RTT  (all devices queried in parallel)
+  Total ≈ Phase 1 total + Phase 3
+  ```
+  *Example (3 rounds, last response at 0.8 s/round, Loop Select 0.5 s, 10 devices, slowest 1.0 s):*
+  *Phase 1 = 3 × (0.8 + 0.5) + 2 × 0.1 = **4.1 s**, Phase 3 ≈ **1.0 s** → Total ≈ **5.1 s***
+
+#### Device Query Timing (Phase 3)
+
+| Setting | Default | Description |
+|---------|---------|-------------|
+| Device Query Timeout | 1.5 s | Per-device info query timeout. All found devices are queried **in parallel**, so total Phase 3 time ≈ the slowest single device RTT, not the sum. Increase for legacy or slow-responding devices (recommended: 1.5 s normal / 2.0 s slow / 1.0 s fast) |
+
+> **On-demand Query** (Debug section): When enabled, Phase 3 is skipped entirely during search — no device query is sent until the user clicks on a device. See below.
+
+#### UI Settings
+
+| Setting | Default | Description |
+|---------|---------|-------------|
+| Progress Bar Update Step | 10 % | Progress bar refresh interval. Lower value = smoother animation but higher CPU usage |
+| Progress Bar Auto-hide Delay | 1000 ms | How long the progress bar stays visible after search completes |
+
+#### Debug / Experimental
+
+| Setting | Default | Description |
+|---------|---------|-------------|
+| Show Elapsed Time | Off | Display total search duration in the status bar after search completes (debug use) |
+| On-demand Query *(Experimental)* | Off | **Disabled (default)**: Phase 3 runs automatically — device details are ready immediately when you click. **Enabled**: Phase 3 is skipped at search time; first click on a device triggers a live query (~1–2 s delay). Trade-off: faster search completion vs. per-device first-click latency |
+
 ## Setting
 
 'Setting' button is used to apply your configurations. \
