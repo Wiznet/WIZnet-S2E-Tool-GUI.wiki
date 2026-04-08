@@ -7,21 +7,15 @@ If you have any problems using the tool, please report the problem.
 - [Github Issue page](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/issues)
 - [WIZnet Forum](https://forum.wiznet.io/)
 
-## Latest Update
-- **v1.6.1.1**
-  - Added `File > Device Search`
-  - Added `F5` shortcut for `Device Search`
-  - Improved WIZ1x0SR layout, metadata placement, and input field visibility
-  - Fixed Apply crash caused by incomplete response parsing
-  - Release page: https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/releases
+## Documentation Notes
+- Search-related updates, including `File > Device Search`, `F5`, and the WIZ1x0SR search option, are described in:
+  - [Common Configuration (English) - Search](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Common-Configuration_en#search)
+  - [Common Configuration (Korean) - Search](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Common-Configuration_ko#search)
 
-## 최근 업데이트
-- **v1.6.1.1**
-  - `File > Device Search` 메뉴 추가
-  - `Device Search` 단축키 `F5` 추가
-  - WIZ1x0SR 레이아웃, 상단 메타 정보 배치, 입력 필드 가시 폭 개선
-  - Apply 응답 불완전 시 발생하던 크래시 수정
-  - 릴리즈 페이지: https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/releases
+## 문서 안내
+- `File > Device Search`, `F5`, WIZ1x0SR 검색 옵션 관련 내용은 아래 문서의 `Search` 항목을 참고하세요.
+  - [Common Configuration (English) - Search](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Common-Configuration_en#search)
+  - [Common Configuration (Korean) - Search](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Common-Configuration_ko#search)
 
 
 ## Contents 

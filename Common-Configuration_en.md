@@ -18,6 +18,35 @@ When you click on a device, each of information appears in the right pane.
 
 <img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/wizconfig_main_V1.0.0.png" width="100%"></img>
 
+### Device Search
+
+You can start a search from the toolbar `Device Search` button as before.
+The same action is also available from `File > Device Search`, and the shortcut key is `F5`.
+
+This is useful when you want to trigger a new search quickly without moving the cursor back to the toolbar.
+
+### Search Method - WIZ1x0SR (UDP:1460)
+
+`Search method` now includes the `WIZ1x0SR (UDP:1460)` option.
+
+When this option is enabled, the tool also searches for WIZ1x0SR devices over UDP port 1460.
+Because an additional search path is used, total search time can increase.
+
+Enable this option first, then run `Device Search`.
+
+### Searching WIZ1x0SR devices
+
+After `WIZ1x0SR (UDP:1460)` is checked and `Device Search` is executed, the tool can find the following devices through the WIZ1x0SR search flow:
+
+- WIZ100SR
+- WIZ105SR
+- WIZ110SR
+- WIZ1000
+
+All of these devices are displayed in the searched result list as `WIZ1x0SR`.
+
+When one of these devices is selected, its settings appear in the right pane using the previous-style WIZ1x0SR configuration layout.
+
 ### Retry Search
 
 The search automatically retries up to 3 times by default, accumulating results across rounds to reduce missed devices.

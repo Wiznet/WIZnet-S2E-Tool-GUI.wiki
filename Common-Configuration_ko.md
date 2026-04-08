@@ -18,6 +18,35 @@ Config Tool을 실행하고 `Search` 버튼을 클릭합니다.
 
 <img src="https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/wizconfig_main_V1.0.0.png" width="100%"></img>
 
+### Device Search
+
+검색은 기존과 같이 툴바의 `Device Search` 버튼으로 실행할 수 있습니다.
+동일한 기능이 `File > Device Search` 메뉴에도 추가되었고, 단축키 `F5`로도 바로 실행할 수 있습니다.
+
+툴바로 마우스를 다시 이동하지 않고 빠르게 새 검색을 실행하고 싶을 때 유용합니다.
+
+### Search Method - WIZ1x0SR (UDP:1460)
+
+`Search method` 영역에 `WIZ1x0SR (UDP:1460)` 옵션이 추가되었습니다.
+
+이 옵션을 선택하면 UDP 1460 기반의 WIZ1x0SR 검색이 함께 수행됩니다.
+추가 검색 경로가 활성화되므로 전체 검색 시간은 더 길어질 수 있습니다.
+
+먼저 이 옵션을 선택한 뒤 `Device Search`를 실행해야 합니다.
+
+### WIZ1x0SR 장비 검색
+
+`WIZ1x0SR (UDP:1460)`를 선택하고 `Device Search`를 실행하면 다음 장비를 WIZ1x0SR 검색 방식으로 찾을 수 있습니다.
+
+- WIZ100SR
+- WIZ105SR
+- WIZ110SR
+- WIZ1000
+
+이 장비들은 검색 결과 목록에서 모두 `WIZ1x0SR`로 표시됩니다.
+
+검색된 장비를 선택하면 우측 설정 영역에 이전 버전과 같은 형태의 WIZ1x0SR 설정 UI가 표시됩니다.
+
 ### 반복 검색 (Retry Search)
 
 검색은 기본적으로 최대 3회 자동 반복되며, 매 회 결과를 누적하여 누락 장비를 최소화합니다.
