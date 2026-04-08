@@ -63,6 +63,12 @@ WIZnet-S2E-Tool-GUI에서 지원하는 제품 리스트는 다음과 같습니�
 - [WIZ750SR-105](https://docs.wiznet.io/Product/S2E-Module/WIZ750SR-1xx-Series/WIZ750SR-105)
 - [WIZ750SR-110](https://docs.wiznet.io/Product/S2E-Module/WIZ750SR-1xx-Series/WIZ750SR-110)
 - [WIZ107SR](https://docs.wiznet.io/Product/S2E-Module/WIZ107SR) & [WIZ108SR](https://docs.wiznet.io/Product/S2E-Module/WIZ108SR)
+- WIZ1x0SR Series
+  - WIZ100SR
+  - WIZ105SR
+  - WIZ110SR
+  - WIZ1000
+  > **Note:** 해당 모델들은 장비에서 모델명을 제공하지 않으므로 검색 결과에서 모두 `WIZ1x0SR`로 표시됩니다.
 - WIZ5xxSR-RP Series
   - [WIZ500SR-RP](https://docs.wiznet.io/Product/S2E-Module/WIZ5xxSR-RP-Series/WIZ500SR-RP/overview)
   - [WIZ505SR-RP](https://docs.wiznet.io/Product/S2E-Module/WIZ5xxSR-RP-Series/WIZ505SR-RP/overview)
