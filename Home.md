@@ -7,16 +7,6 @@ If you have any problems using the tool, please report the problem.
 - [Github Issue page](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/issues)
 - [WIZnet Forum](https://forum.wiznet.io/)
 
-## Documentation Notes
-- Search-related updates, including `File > Device Search`, `F5`, and the WIZ1x0SR search option, are described in:
-  - [Common Configuration (English) - Search](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Common-Configuration_en#search)
-  - [Common Configuration (Korean) - Search](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Common-Configuration_ko#search)
-
-## 문서 안내
-- `File > Device Search`, `F5`, WIZ1x0SR 검색 옵션 관련 내용은 아래 문서의 `Search` 항목을 참고하세요.
-  - [Common Configuration (English) - Search](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Common-Configuration_en#search)
-  - [Common Configuration (Korean) - Search](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/wiki/Common-Configuration_ko#search)
-
 
 ## Contents 
 ### WIZnet Configuration Tool Wiki [한글]
