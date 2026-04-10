@@ -111,10 +111,16 @@ Search ID code가 설정된 장치를 검색하기 위한 입력 항목
 
 ### ⑥ WIZ1x0SR option
 
+  ![Search method WIZ1x0SR Option](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/search-method-wiz1x0sr.png?raw=true)
+
 WIZ1x0SR (WIZ100SR, WIZ105SR, WIZ110SR) 장비는 검색 방식이 달라 기존 방식으로는 검색되지 않습니다.
-이 옵션을 활성화하면 기존 장비 검색 후 WIZ1x0SR 장비 검색이 추가로 수행됩니다.
+아래 옵션을 활성화하면 기존 장비 검색 후 WIZ1x0SR 장비 검색이 추가로 수행됩니다.
+
+  ![earch method WIZ1x0SR Checkbox](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/search-method-wiz1x0sr-checkbox.png?raw=true)
 
 ### ⑦ WIZ1x0SR search warning
+
+  ![earch method WIZ1x0SR Warning](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/search-method-wiz1x0sr-warning.png?raw=true)
 
 WIZ1x0SR 검색 옵션을 활성화할 경우, 검색 시간이 증가할 수 있습니다.
 
