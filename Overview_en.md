@@ -24,6 +24,7 @@ Python interpreter based and it is platform independent. It works on version 3.6
 ### Windows 
 - Windows 7  
 - Windows 10  
+- Windows 11  
 
   Recommended to use tool at a resolution of **1440*900 or higher.** \
   We plan to update to support lower resolutions in future versions.

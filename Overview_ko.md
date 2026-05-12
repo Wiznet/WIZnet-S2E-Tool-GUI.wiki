@@ -19,6 +19,7 @@
 ### Windows
 - Windows 7
 - Windows 10
+- Windows 11
 
   **1440*900 또는 그 이상의 환경에서 사용하는 것을 권장합니다.** 
 

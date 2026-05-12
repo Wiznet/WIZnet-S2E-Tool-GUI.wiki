@@ -343,3 +343,14 @@ WIZ1x0SR 검색 옵션을 활성화할 경우, 검색 시간이 증가할 수 �
 
 - 검색 동작의 과정 및 결과를 표시합니다.<br />이 때, 장치가 다수 일 경우 사용자가 선택한 장치의 MAC 주소를 함께 표시합니다.
 - 펌웨어 업데이트 수행 시, 진행 현황 표시(Progress bar)를 함께 나타냅니다.
+
+### ⑪ 터미널 패널
+
+Hercules 등 외부 터미널 툴을 대체하는 내장 터미널 유틸리티입니다. 메인 창 오른쪽에 패널 형태로 붙어서 열립니다.
+
+- **열기/닫기:** 툴바 `Terminal` 버튼, `Options > Terminal` 메뉴, 또는 단축키 `Ctrl+T`
+- **탭 구성:** UDP / TCP Client / TCP Server / Serial
+- 메인 창 오른쪽에 자동으로 붙고, 창 이동 시 함께 이동합니다.
+- 드래그하여 분리 후 📌 버튼을 눌러 언제든 다시 붙일 수 있습니다.
+
+![터미널 패널](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/terminal_panel_window.png?raw=true)

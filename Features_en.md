@@ -23,3 +23,14 @@ Configuration Tool's working status
 * Basic settings, Options, User I/O tab (WIZ750SR)
 ### ⑦ Each channel options
 Options for each channel. If the device has more than 1 channel, it will display a multi-channel tab.
+
+### ⑧ Terminal Panel
+
+A built-in terminal utility that replaces the need for external tools like Hercules. Opens as a panel attached to the right side of the main window.
+
+- **Toggle:** toolbar `Terminal` button, `Options > Terminal` menu, or `Ctrl+T`
+- **Tabs:** UDP / TCP Client / TCP Server / Serial
+- The panel snaps to the right of the main window and follows as it moves.
+- Drag to detach; click 📌 to re-snap at any time.
+
+![Terminal Panel](https://github.com/Wiznet/WIZnet-S2E-Tool-GUI/blob/master/doc/images/terminal_panel_window.png?raw=true)

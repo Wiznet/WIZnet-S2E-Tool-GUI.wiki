@@ -3,8 +3,10 @@
 - [Search](#search)
 - [Setting](#setting)
 - [Firmware Upload](#firmware-upload)
+  - [FW from Git](#fw-from-git)
 - [Reset](#reset)
 - [Factory Reset](#factory-reset)
+- [Device-specific Notes](#device-specific-notes)
 
 
 ## Search
@@ -196,6 +198,32 @@ About WIZ750SR, refer to below links.
   | **WARNING: DO NOT TURN OFF POWER DURING FIRMWARE UPLOADING IT CAN CAUSE MALFUNCTIONING** |
   | ---------------------------------------------------------------------------------------- |
 
+### FW from Git
+
+The `Upload` toolbar button now includes a dropdown menu with two options:
+
+- **FW from local PC** — opens a file selection dialog (original behavior)
+- **FW from Git** — downloads firmware directly from the official WIZnet GitHub repository
+
+<img src="https://raw.githubusercontent.com/Wiznet/WIZnet-S2E-Tool-GUI/master/doc/images/firmware_upload_dropdown.png" width="35%"></img>
+
+**How to use:**
+
+1. Select a device from the device list.
+2. Click the small dropdown arrow on the `Upload` button and choose **FW from Git**.
+3. The FW from Git dialog opens, listing available firmware releases for the selected device.
+
+<img src="https://raw.githubusercontent.com/Wiznet/WIZnet-S2E-Tool-GUI/master/doc/images/firmware_upload_fw_from_git.png" width="35%"></img>
+
+4. Select the desired firmware version and click **Download & Load**.
+5. The firmware file is downloaded automatically and loaded into the upload field.
+6. Proceed with the normal firmware upload.
+
+> **Notes:**
+> - An internet connection is required.
+> - The firmware download path can be changed via `Options > FW 다운로드 경로...`
+> - Only **App (application)** binary files are used for firmware upload. Boot firmware is not supported.
+
 ## Reset
 
 Option for reboot the device.
@@ -218,3 +246,18 @@ If you press the 'Factory' button, the confirmation window will appear like belo
 Press 'Yes' button to proceed factory reset.
 
 The device will automatically reboot after the factory reset.
+
+## Device-specific Notes
+
+### WIZ107SR / WIZ108SR
+
+WIZ107SR and WIZ108SR have the following differences from other supported devices:
+
+| Item | WIZ107SR / WIZ108SR | Other devices |
+|------|---------------------|---------------|
+| Max baud rate | 230400 bps | Up to 3 Mbps (device-dependent) |
+| TCP retransmission timeout (TR) | Not supported — hidden in UI | Supported on most devices |
+| 9-bit data bit | Not available | Supported on select devices |
+| PPPoE | Supported | Device-dependent |
+| DDNS | Supported | Device-dependent |
+| Serial interface | RS232 / RS422 / RS485 | RS232 (most devices) |

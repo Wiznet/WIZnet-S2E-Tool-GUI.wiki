@@ -3,8 +3,10 @@
 - [Search](#search)
 - [Setting](#setting)
 - [Firmware Upload](#firmware-upload)
+  - [FW from Git](#fw-from-git)
 - [Reset](#reset)
 - [Factory Reset](#factory-reset)
+- [장치별 참고 사항](#장치별-참고-사항)
 
 
 ## Search
@@ -193,6 +195,31 @@ WIZ750SR series 디바이스의 경우는 아래 링크를 참조하세요.
 
 **펌웨어 업로드 중에는 전원을 끄지 마십시오. 오동작의 원인이 될 수 있습니다.**
 
+### FW from Git
+
+툴바의 `Upload` 버튼은 이제 드롭다운 메뉴를 포함하며 두 가지 옵션을 제공합니다:
+
+- **FW from local PC** — 파일 선택 대화상자 열기 (기존 방식)
+- **FW from Git** — WIZnet 공식 GitHub 저장소에서 직접 펌웨어를 다운로드
+
+<img src="https://raw.githubusercontent.com/Wiznet/WIZnet-S2E-Tool-GUI/master/doc/images/firmware_upload_dropdown.png" width="35%"></img>
+
+**사용 방법:**
+
+1. 장치 목록에서 장치를 선택합니다.
+2. `Upload` 버튼의 드롭다운 화살표를 클릭하고 **FW from Git**을 선택합니다.
+3. FW from Git 다이얼로그가 열리며, 선택된 장치에 사용 가능한 펌웨어 릴리즈 목록이 표시됩니다.
+
+<img src="https://raw.githubusercontent.com/Wiznet/WIZnet-S2E-Tool-GUI/master/doc/images/firmware_upload_fw_from_git.png" width="35%"></img>
+
+4. 원하는 펌웨어 버전을 선택하고 **Download & Load**를 클릭합니다.
+5. 펌웨어 파일이 자동으로 다운로드되고 업로드 필드에 로드됩니다.
+6. 이후 일반 펌웨어 업로드 절차를 진행합니다.
+
+> **참고 사항:**
+> - 인터넷 연결이 필요합니다.
+> - 다운로드 경로는 `Options > FW 다운로드 경로...`에서 변경할 수 있습니다.
+> - 펌웨어 업로드에는 **App(애플리케이션) 바이너리**만 사용합니다. Boot 펌웨어는 지원되지 않습니다.
 
 ## Reset
 
@@ -207,3 +234,18 @@ WIZ750SR series 디바이스의 경우는 아래 링크를 참조하세요.
 'Factory' 버튼을 누르면 진행 확인 팝업 창이 나타나며, 확인 버튼을 누르면 공장 초기화가 진행됩니다.
 
 <img src="https://raw.githubusercontent.com/Wiznet/WIZnet-S2E-Tool-GUI/master/doc/images/config_factory.png" width="45%"></img>
+
+## 장치별 참고 사항
+
+### WIZ107SR / WIZ108SR
+
+WIZ107SR 및 WIZ108SR은 다른 지원 장치와 다음과 같은 차이점이 있습니다:
+
+| 항목 | WIZ107SR / WIZ108SR | 기타 장치 |
+|------|---------------------|-----------|
+| 최대 보드레이트 | 230400 bps | 최대 3 Mbps (장치별 상이) |
+| TCP 재전송 타임아웃 (TR) | 미지원 — UI에서 숨김 | 대부분 지원 |
+| 9-bit 데이터 비트 | 사용 불가 | 일부 장치 지원 |
+| PPPoE | 지원 (탭 표시) | 장치별 상이 |
+| DDNS | 지원 (탭 표시) | 장치별 상이 |
+| 시리얼 인터페이스 | RS232 / RS422 / RS485 | RS232 (대부분) |
